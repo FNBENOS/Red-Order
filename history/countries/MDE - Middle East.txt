@@ -25,12 +25,19 @@ set_popularities = {
     nationalism = 18
     monarchist = 0
 }
-
-#recruit_character = 	
-set_convoys = 200
-
+add_political_power = 23
+set_stability = 0.04
+set_war_support = 0.11
+add_command_power = 23
+add_manpower = 40123
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 40
+}
 declare_war_on = {
 	target = IRQ
 	type = annex_everything
 }
+
+recruit_character = MDE_Hafez_al_Assad
 

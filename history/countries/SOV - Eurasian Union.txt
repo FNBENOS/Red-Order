@@ -20,8 +20,15 @@ set_popularities = {
     monarchist = 0
 }
 		
-
-		
+add_political_power = 240
+set_stability = 0.45
+set_war_support = 0.78
+add_command_power = 40
+add_manpower = 1340125
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 300
+}	
 				
 SOV = {
     create_faction = "Eurasian Socialist Union"

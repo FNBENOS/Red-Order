@@ -18,6 +18,14 @@ set_popularities = {
     monarchist = 16
     nationalism = 3
 }
-
+add_political_power = 90
+set_stability = 0.32
+set_war_support = 0.21
+add_command_power = 23
+add_manpower = 140123
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 760
+}
 
 recruit_character = UKB_Tony_Blair

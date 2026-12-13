@@ -25,7 +25,14 @@ set_popularities = {
     nationalism = 14
     monarchist = 0
 }
-
-#recruit_character = 	
-set_convoys = 0
+add_political_power = 90
+set_stability = 0.09
+set_war_support = 0.33
+add_command_power = 23
+add_manpower = 20123
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 20
+}
+recruit_character = BLK_Ion_Iliescu	
 
