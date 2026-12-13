@@ -1,0 +1,13 @@
+spriteTypes = {
+
+    spriteType = {
+        name = "GFX_ro_iraq_victory_background"
+        texturefile = "gfx/super_events/Super_Event_Iraqi_victory.dds"
+    }
+
+    spriteType = {
+        name = "GFX_ro_super_event_close"
+        texturefile = "gfx/Super_Event_Close_Button.dds"
+    }
+
+}

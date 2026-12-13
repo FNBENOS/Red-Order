@@ -1,0 +1,12 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_news_usa_vic_irq"
+		texturefile = "gfx/event_pictures/news/news_usa_vic_irq.jpg"
+	}
+	
+	spriteType = {
+		name = "GFX_news_sov_vic_irq"
+		texturefile = "gfx/event_pictures/news/news_sov_vic_irq.jpg"
+	}
+}

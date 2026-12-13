@@ -1,0 +1,34 @@
+add_namespace = News_from_RO
+
+# Marco Polo Bridge I
+news_event = {
+	id = News_from_RO.1
+	title = News_from_RO.1.t
+	desc = News_from_RO.1.d
+	picture = GFX_news_usa_vic_irq
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Freedom in east..."
+		set_country_flag = ro_se_iraq_victory_visible
+		play_song = "ro_se_iraq_victory_song"
+	}
+}
+
+news_event = {
+	id = News_from_RO.2
+	title = News_from_RO.2.t
+	desc = News_from_RO.2.d
+	picture = GFX_news_sov_vic_irq
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Eurasia back in power..."
+	}
+}
