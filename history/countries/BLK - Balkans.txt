@@ -35,4 +35,6 @@ add_equipment_to_stockpile = {
 	amount = 20
 }
 recruit_character = BLK_Ion_Iliescu	
-
+add_ideas = {
+		RO_SOV_EUROPEAN_PAIN
+	}	

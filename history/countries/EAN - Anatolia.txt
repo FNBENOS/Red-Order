@@ -1,6 +1,6 @@
 ﻿capital = 49
 
-oob = "CEU_2000"
+oob = "EAN_2000"
 country_lock_all_division_template = yes
 
 
@@ -27,5 +27,18 @@ set_popularities = {
 }
 
 
-set_convoys = 0
 
+add_ideas = {
+		RO_SOV_EUROPEAN_PAIN
+	}	
+	add_political_power = 20
+set_stability = 0.00
+set_war_support = 0.11
+add_command_power = 2
+add_manpower = 40125
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 50
+}	
+
+recruit_character = EAN_Aydemira_Gülera	

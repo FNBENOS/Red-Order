@@ -25,7 +25,17 @@ set_popularities = {
     nationalism = 6
     monarchist = 1
 }
-
+add_ideas = {
+		RO_SOV_EUROPEAN_PAIN
+	}	
 recruit_character = CEU_Hans_Modrow	
-set_convoys = 0
+add_political_power = 20
+set_stability = 0.00
+set_war_support = 0.11
+add_command_power = 2
+add_manpower = 40125
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 50
+}	
 

@@ -26,5 +26,18 @@ set_popularities = {
     monarchist = 1
 }
 
-set_convoys = 0
+add_political_power = 30
+set_stability = 0.03
+set_war_support = 0.03
+add_command_power = 2
+add_manpower = 60123
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 10
+}
 
+recruit_character = WEU_Robert_Hue
+
+add_ideas = {
+		RO_SOV_EUROPEAN_PAIN
+	}	
