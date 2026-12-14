@@ -35,6 +35,6 @@ add_equipment_to_stockpile = {
 
 # LEADERS #
 
-#recruit_character = 	
+recruit_character = CAF_Alfonso_Portillo	
 
 
