@@ -1,4 +1,4 @@
-﻿capital = 1107
+﻿capital = 313
 
 oob = "CAF_2000"
 
