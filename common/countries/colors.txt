@@ -1,5 +1,9 @@
 #reload countrycolors
 
+CAF = {
+	color = rgb { 0 140 140 }
+	color_ui = rgb { 0 140 140 }
+}
 MDE = {
 	color = rgb { 145 0 0 }
 	color_ui = rgb { 145 0 0 }
