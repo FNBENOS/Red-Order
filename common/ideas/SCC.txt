@@ -1,6 +1,6 @@
 ideas = {
 country = {
-	RO_SCC_EUROPEAN_PAIN = {
+	RO_SOV_EUROPEAN_PAIN = {
 		picture = SOV_EU_PAIN
 
 		allowed = {
