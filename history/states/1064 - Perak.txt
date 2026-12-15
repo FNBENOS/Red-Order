@@ -14,16 +14,17 @@ state = {
 
 	history = {
 
-		owner = MAL
+		owner = INS
+		add_core_of = INS
 		add_core_of = MAL
 
 		victory_points = {
-			1376 1 # Ipoh 
+			1376 7 # Ipoh 
 		}
 
 		buildings = {
 
-			infrastructure = 1
+			infrastructure = 3
 
 		}
 		

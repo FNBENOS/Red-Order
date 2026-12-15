@@ -12,7 +12,8 @@ state = {
 
 	history = {
 
-		owner = PHI
+		owner = INS
+		add_core_of = INS
 		add_core_of = PHI
 
 		buildings = {

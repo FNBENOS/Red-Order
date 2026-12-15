@@ -1,9 +1,9 @@
 state = {
 	id = 1021
 	name = "STATE_1021"
-	manpower = 557745
+	manpower = 4035245
 	
-	state_category = large_town
+	state_category = metropolis
 	
 	resources = {
 		steel = 10
@@ -13,18 +13,19 @@ state = {
 
 	history = {
 
-		owner = SNG
+		owner = INS
 		add_core_of = MAL
 		add_core_of = SNG
+		add_core_of = INS
 
 		victory_points = {
-			12299 10 # Singapore
+			12299 30 # Singapore
 		}
 
 		buildings = {
 
 			infrastructure = 2
-			industrial_complex = 1
+			industrial_complex = 12
 			air_base = 6
 
 			12299 = {

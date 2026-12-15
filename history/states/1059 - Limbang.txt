@@ -3,29 +3,32 @@ state = {
 	id = 1059
 	name = "STATE_1059"
 
-	manpower = 89800
+	manpower = 189800
 
 	resources = {
 		oil = 1
 		coal = 2 
 	}
 	
-	state_category = rural
+	state_category = city
 
 	history = {
 
-		owner = MAL
+		owner = INS
+		add_core_of = INS
 		add_core_of = MAL
 		add_core_of = SAR
 		add_core_of = BRN 
 
 		victory_points = {
-			13378 1 # Limbang
+			13378 7 # Limbang
 		}
 
 		buildings = {
 
-			infrastructure = 1
+			infrastructure = 4
+			dockyard = 2
+			arms_factory = 3
 
 		}
 		
