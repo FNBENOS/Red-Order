@@ -1,7 +1,9 @@
 ﻿capital = 1107
 
 oob = "USA_2000"
-
+SOV = {
+    create_faction = "North Atlantic Treaty Organization"
+}
 
 set_politics = {
     ruling_party = liberalism
@@ -31,7 +33,13 @@ add_equipment_to_stockpile = {
 	amount = 400
 }
 
-
+USA = {
+    set_autonomy = {
+        target = CSS
+        autonomy_state = autonomy_integrated_puppet
+        freedom_level = 0.5
+    }
+}
 
 # LEADERS #
 
