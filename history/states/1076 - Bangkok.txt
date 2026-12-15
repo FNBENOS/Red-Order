@@ -9,7 +9,7 @@ state = {
 
 	history = {
 
-		owner = SIA
+		owner = PLA
 		add_core_of = SIA
 
 		buildings = {

@@ -14,7 +14,7 @@ state = {
 
 	history = {
 
-		owner = PRC
+		owner = PLA
 		add_core_of = VIN
 		
 		victory_points = {
@@ -22,19 +22,19 @@ state = {
 		}
 
 		victory_points = {
-			9948 1 # Lang Son 
+			9948 5 # Lang Son 
 		}
 
 		victory_points = {
-			12065 1 # Cao Bang 
+			12065 7 # Cao Bang 
 		}
 
 		victory_points = {
-			12319 1 # Lào Cai
+			12319 4 # Lào Cai
 		}
 
 		victory_points = {
-			4119 2 # Haiphong
+			4119 6 # Haiphong
 		}
 
 		buildings = {

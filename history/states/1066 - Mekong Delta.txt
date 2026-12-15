@@ -11,7 +11,7 @@ state = {
 
 	history = {
 		
-		owner = VIN
+		owner = PLA
 		add_core_of = VIN
 
 		victory_points = {
