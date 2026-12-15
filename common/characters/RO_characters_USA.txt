@@ -14,4 +14,19 @@ characters = {
 			id = -1
 		}
 	}
+		CSS_Central_Intelligence_Agency = {
+		name = "Central Intelligence Agency"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/csa_agency.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberal
+			traits = { }
+			desc = ""
+			expire = "2025.1.1.1"
+			id = -1
+		}
+	}
 }
