@@ -1,5 +1,8 @@
 #reload countrycolors
-
+CSS = {
+	color = rgb { 20 97 127 }
+	color_ui = rgb { 28 138 178 }
+}
 CAF = {
 	color = rgb { 0 140 140 }
 	color_ui = rgb { 0 140 140 }
