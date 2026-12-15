@@ -1,4 +1,9 @@
 #reload countrycolors
+
+PLA = {
+	color = rgb { 245 12 55 }
+	color_ui = rgb { 178 34 60 }
+}
 CSS = {
 	color = rgb { 20 97 127 }
 	color_ui = rgb { 28 138 178 }
