@@ -1,0 +1,33 @@
+state={
+	id=1114
+	name="STATE_1114"
+	
+	state_category = city
+	resources={
+		rubber=300 # was: 2
+	}
+	history={
+		owner = ETH
+		victory_points = {
+			2196 25
+		}
+		buildings = {
+			infrastructure = 2
+			2196 = {
+				naval_base = 2
+
+			}
+
+		}
+			add_core_of = TZN
+			add_core_of = ETH
+	}
+
+	provinces={
+		2196 8182 8183 8201 8205 10845 12944 12967
+	}
+	manpower=7299000
+	buildings_max_level_factor=1.000
+
+	local_supplies=0.0 
+}

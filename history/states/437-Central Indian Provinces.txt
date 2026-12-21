@@ -1,0 +1,24 @@
+state={
+	id=437
+	name="STATE_437"
+	provinces={
+		2092 2105 4106 7080 7205 8076 10816 11993 11995 12080 
+	}
+	manpower=29628198
+	buildings_max_level_factor=1.000
+	state_category=large_city
+	local_supplies=0.000
+
+	history={
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			4106 15
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 6
+			arms_factory = 3
+		}
+	}
+}

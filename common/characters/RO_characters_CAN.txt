@@ -1,0 +1,17 @@
+characters = {
+	CAN_Jean_Chretien = {
+		name = "Jean Chrétien"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/Jean.dds"
+			}
+		}
+		country_leader = {
+			ideology = liberal
+			traits = { }
+			desc = ""
+			expire = "2025.1.1.1"
+			id = -1
+		}
+	}
+}

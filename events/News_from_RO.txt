@@ -1,0 +1,106 @@
+add_namespace = News_from_RO
+
+
+news_event = {
+	id = News_from_RO.1
+	title = News_from_RO.1.t
+	desc = News_from_RO.1.d
+	picture = GFX_news_usa_vic_irq
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Freedom in east..."
+		set_country_flag = ro_se_iraq_victory_visible
+		play_song = "ro_se_iraq_victory_song"
+	}
+}
+
+news_event = {
+	id = News_from_RO.2
+	title = News_from_RO.2.t
+	desc = News_from_RO.2.d
+	picture = GFX_news_sov_vic_irq
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Eurasia back in power..."
+	}
+}
+
+news_event = {
+	id = News_from_RO.3
+	title = News_from_RO.3.t
+	desc = News_from_RO.3.d
+	picture = GFX_news_SAF_civil_war
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Forseen Consequences..."
+	}
+}
+news_event = {
+	id = News_from_RO.4
+	title = News_from_RO.4.t
+	desc = News_from_RO.4.d
+	picture = GFX_news_SAF_civil_war_usa_vic
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Freedom in Africa secured!"
+	}
+}
+news_event = {
+	id = News_from_RO.5
+	title = News_from_RO.5.t
+	desc = News_from_RO.5.d
+	picture = GFX_news_AFR_DISASTER
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Unforseen Consequences..."
+	}
+}
+news_event = {
+	id = News_from_RO.6
+	title = News_from_RO.6.t
+	desc = News_from_RO.6.d
+	picture = GFX_news_SAF_civil_war_sov_vic
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Africa IS LOST..."
+	}
+}
+
+news_event = {
+	id = News_from_RO.7
+	title = News_from_RO.7.t
+	desc = News_from_RO.7.d
+	picture = GFX_news_SAF_integration
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "What? Why?"
+	}
+}

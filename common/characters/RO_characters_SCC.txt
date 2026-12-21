@@ -1,0 +1,17 @@
+characters = {
+	SCC_Lars_Ohly = {
+		name = "Lars Ohly"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SCC/Lars.dds"
+			}
+		}
+		country_leader = {
+			ideology = Socialist_Eurasianism
+			traits = { }
+			desc = ""
+			expire = "2025.1.1.1"
+			id = -1
+		}
+	}
+}
