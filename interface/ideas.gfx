@@ -1,7 +1,0 @@
-spriteTypes = {
-
-	spriteType = {
-		name = "GFX_idea_SOV_EU_PAIN"
-		texturefile = "gfx/interface/ideas/SOV/SOV_EU_PAIN.dds"
-	}
-}
