@@ -1,0 +1,33 @@
+RO_great_iraqi_revolt_usa_category = {
+	icon = GFX_iraqi_revolt
+	picture = GFX_PROXY_Iraqi_cw_cat_banner
+
+	allowed = {
+			original_tag = USA
+		}
+
+	visible = {
+			tag = USA
+	}
+
+	priority = 90
+}
+RO_SAF_civil_war_usa_category = {
+	icon = GFX_SAF_cw
+	picture = GFX_PROXY_saf_cw_cat_banner
+
+	allowed = {
+		original_tag = USA
+	}
+
+	visible = {
+		original_tag = USA
+		country_exists = SAF
+		country_exists = CSF
+		SAF = {
+			has_war_with = CSF
+		}
+	}
+
+	priority = 90
+}

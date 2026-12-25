@@ -1,0 +1,114 @@
+﻿focus_tree = {
+	id = eurasia_1_leader_dead_focus
+country = {
+		factor = 0
+	}
+	focus = {
+	
+		id = SOV_Rest_in_peace_comrade
+		icon = GFX_SOV_rest_in_peace_comrade
+		x = 0
+		y = 1
+
+		prerequisite = { }
+		mutually_exclusive = { }
+		
+		cost = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+		        country_event = {id = USSR.5}
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_The_power_struggle
+		icon = GFX_SOV_The_power_struggle
+		x = 0
+		y = 2
+
+		prerequisite = {focus = SOV_Rest_in_peace_comrade}
+		mutually_exclusive = { }
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = -15
+			SOV = {
+				country_event = { id = USSR.6 }
+			}
+		}
+	}
+	
+	focus = {
+		id = SOV_The_Union_Must_Survive
+		icon = GFX_SOV_the_union_must_survive
+		x = 0
+		y = 3
+
+		prerequisite = {focus = SOV_The_power_struggle}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.7 }
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_The_Party_Meeting
+		icon = GFX_SOV_Party_meeting
+		x = 0
+		y = 4
+
+		prerequisite = {focus = SOV_The_Union_Must_Survive}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.8 }
+			}
+		}
+	}
+	
+
+
+
+
+
+
+}

@@ -1,0 +1,12 @@
+
+music_station = "Superevents OUTLAWED FOR CIVILIANS"
+
+music = {
+	song = "ro_se_iraq_victory_song"
+	chance = {
+		modifier = {
+			factor = 0
+		}
+	}
+}
+

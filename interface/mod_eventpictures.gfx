@@ -1,0 +1,75 @@
+spriteTypes = {
+
+#NEWS#
+	spriteType = {
+		name = "GFX_news_usa_vic_irq"
+		texturefile = "gfx/event_pictures/news/news_usa_vic_irq.jpg"
+	}
+	
+	spriteType = {
+		name = "GFX_news_sov_vic_irq"
+		texturefile = "gfx/event_pictures/news/news_sov_vic_irq.jpg"
+	}
+	
+	spriteType = {
+		name = "GFX_news_SAF_civil_war"
+		texturefile = "gfx/event_pictures/news/news_SAF_civil_war.jpg"
+	}
+	spriteType = {
+		name = "GFX_news_SAF_civil_war_sov_vic"
+		texturefile = "gfx/event_pictures/news/news_SAF_civil_war_sov_vic.jpg"
+	}
+	spriteType = {
+		name = "GFX_news_SAF_civil_war_usa_vic"
+		texturefile = "gfx/event_pictures/news/news_SAF_civil_war_usa_vic.jpg"
+	}
+	spriteType = {
+		name = "GFX_news_AFR_DISASTER"
+		texturefile = "gfx/event_pictures/news/news_AFR_DISASTER.jpg"
+	}
+	spriteType = {
+		name = "GFX_news_SAF_integration"
+		texturefile = "gfx/event_pictures/news/news_SAF_integration.jpg"
+	}
+	
+	spriteType = {
+		name = "GFX_news_sov_putin_has_won"
+		texturefile = "gfx/event_pictures/news/news_sov_putin_has_won.jpg"
+	}
+	spriteType = {
+		name = "GFX_news_sov_yazov_won"
+		texturefile = "gfx/event_pictures/news/news_sov_yazov_won.jpg"
+	}
+	spriteType = {
+		name = "GFX_news_sov_ryzhkov_won"
+		texturefile = "gfx/event_pictures/news/news_sov_ryzhkov_won.jpg"
+	}
+	
+	
+	#REPORT EVENTS#
+	
+	spriteType = {
+		name = "GFX_USA_vic_iraq"
+		texturefile = "gfx/event_pictures/Report/USA_vic_iraq.png"
+	}
+	spriteType = {
+		name = "GFX_USA_african_disaster"
+		texturefile = "gfx/event_pictures/Report/USA_african_disaster.png"
+	}
+	spriteType = {
+		name = "GFX_SOV_morning_in_kapital_event"
+		texturefile = "gfx/event_pictures/Report/SOV_morning_in_kapital.png"
+	}
+	spriteType = {
+		name = "GFX_SOV_meeting"
+		texturefile = "gfx/event_pictures/Report/SOV_meeting.png"
+	}
+	spriteType = {
+		name = "GFX_SOV_rest_in_peace"
+		texturefile = "gfx/event_pictures/Report/SOV_rest_in_peace.png"
+	}
+	spriteType = {
+		name = "GFX_SOV_power_struggle"
+		texturefile = "gfx/event_pictures/Report/SOV_power_struggle.png"
+	}
+}

@@ -1,0 +1,21 @@
+sov_add_putin_legitimacy = {
+	add_to_variable = { putin_legitimacy = THIS.legit_delta } # albo przekaż w efekcie przez temp_variable
+	clamp_variable = {
+		var = putin_legitimacy
+		min = 0
+		max = 100
+	}
+}
+
+sov_clamp_putin_vars = {
+	clamp_variable = {
+		var = putin_legitimacy
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = militarist_power
+		min = -50
+		max = 100
+	}
+}

@@ -1,0 +1,17 @@
+characters = {
+	MDE_Hafez_al_Assad = {
+		name = "Hafez al-Assad"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDE/Hafez.dds"
+			}
+		}
+		country_leader = {
+			ideology = Socialist_Eurasianism
+			traits = { }
+			desc = ""
+			expire = "2007.1.1.1"
+			id = -1
+		}
+	}
+}

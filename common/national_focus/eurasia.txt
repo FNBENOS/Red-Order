@@ -1,0 +1,442 @@
+﻿focus_tree = {
+	id = eurasia_focus
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = SOV
+		}
+	}
+	
+	default = no
+	focus = {
+		id = SOV_morning_in_kapital
+		icon = GFX_SOV_morning_in_kapital
+		x = 0
+		y = 1
+
+		prerequisite = { }
+		mutually_exclusive = { }
+		
+		cost = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+		        country_event = {id = USSR.1}
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_victory_with_a_price
+		icon = GFX_SOV_victory_with_a_price
+		x = 0
+		y = 2
+
+		prerequisite = {focus = SOV_morning_in_kapital}
+		mutually_exclusive = { }
+		# = SOV_morning_in_kapital
+		
+		cost = 1
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_political_power = 15
+			SOV = {
+				country_event = { id = USSR.2 }
+			}
+		}
+	}
+	
+	focus = {
+		id = SOV_union_in_new_millenium
+		icon = GFX_SOV_in_new_millennium
+		x = 0
+		y = 3
+
+		prerequisite = {focus = SOV_victory_with_a_price}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.3 }
+			}
+			hidden_effect = { 
+			SOV = {
+				country_event = { id = USSR.4 days = 7 }
+			}
+			}
+		}
+	}
+
+	focus = {
+		id = SOV_begin_reforms
+		icon = GFX_SOV_begin_reforms
+		x = 0
+		y = 4
+
+		prerequisite = {focus = SOV_union_in_new_millenium}
+		mutually_exclusive = { }
+		# = SOV_victory_with_a_price
+		
+		cost = 2
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.12 }
+			}
+			custom_effect_tooltip = REFORMS_NOT_TRUE_HIHIHI
+		}
+	}
+	
+
+
+	focus = {
+		id = SOV_economic_reforms
+		icon = GFX_SOV_economic_reforms
+		x = -3
+		y = 5
+
+		prerequisite = {focus = SOV_begin_reforms}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 0
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.9 }
+			}
+			custom_effect_tooltip = REFORMSECONOMY
+		}
+	}
+
+	focus = {
+		id = SOV_decrease_commodity_production
+		icon = GFX_SOV_economic_reforms
+		x = -5
+		y = 6
+
+		prerequisite = {focus = SOV_economic_reforms}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		SOV = {
+				country_event = { id = USSR.9 }
+			}
+			custom_effect_tooltip = minustoresourcesoutput
+			custom_effect_tooltip = plustoworkercomfort
+
+		}
+	}
+
+	focus = {
+		id = SOV_working_around_clock
+		icon = GFX_SOV_work_around_the_clock
+		x = -3
+		y = 6
+
+		prerequisite = {focus = SOV_economic_reforms}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 0
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.15
+			SOV = {
+				country_event = { id = USSR.9 }
+			}
+			custom_effect_tooltip = plustoworkercomfort10
+			custom_effect_tooltip = minustooutput
+		}
+	}
+	
+	focus = {
+		id = SOV_defund_the_military
+		icon = GFX_SOV_defund_military
+		x = -1
+		y = 6
+
+		prerequisite = {focus = SOV_economic_reforms}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 0
+		}
+		
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.9 }
+			}
+			custom_effect_tooltip = minustohappyarmy
+			custom_effect_tooltip = plustooutput
+		}
+	}
+
+	focus = {
+		id = SOV_quality_over_quantity
+		icon = GFX_SOV_economic_reforms
+		x = -3
+		y = 7
+
+		prerequisite = {focus = SOV_decrease_commodity_production}
+		prerequisite = {focus = SOV_working_around_clock}
+		prerequisite = {focus = SOV_defund_the_military}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 0
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.9 }
+			}
+			custom_effect_tooltip = minustooutput
+			custom_effect_tooltip = plustoworkercomfort10
+		}
+	}
+########################################################################################################
+	focus = {
+		id = SOV_administrative_reforms
+		icon = GFX_SOV_administrative_reforms
+		x = 3
+		y = 5
+
+		prerequisite = {focus = SOV_begin_reforms}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 0
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		add_political_power = -100
+		add_stability = 0.10
+		SOV = {
+				country_event = { id = USSR.10 }
+			}
+			custom_effect_tooltip = plustoadminpower
+			custom_effect_tooltip = 5tobureaucracy
+		}
+	}
+
+	focus = {
+		id = SOV_calm_party_factionalism
+		icon = GFX_SOV_calm_party
+		x = 3
+		y = 7
+
+		prerequisite = {focus = SOV_Reform_secret_police}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			SOV = {
+				country_event = { id = USSR.10 }
+			}
+          		add_stability = 0.08
+                        add_war_support = 0.03
+			add_political_power = -20
+          			add_popularity = {
+          			    ideology = eurasian_system
+          			    popularity = -0.055
+          			}
+					custom_effect_tooltip = plustoadminpower
+			custom_effect_tooltip = 5tobureaucracy
+			custom_effect_tooltip = plustopartyhappines
+		}
+	}
+
+	focus = {
+		id = SOV_Reform_secret_police
+		icon = GFX_SOV_administrative_reforms
+		x = 3
+		y = 6
+
+		prerequisite = {focus = SOV_administrative_reforms}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 15
+			SOV = {
+				country_event = { id = USSR.10 }
+			}
+			custom_effect_tooltip = plustopartyhappines
+		}
+	}
+
+	focus = {
+		id = SOV_hunt_down_corrupted_people
+		icon = GFX_SOV_administrative_reforms
+		x = 1
+		y = 7
+
+		prerequisite = {focus = SOV_Reform_secret_police}
+		mutually_exclusive = { }
+		
+		cost = 3
+		ai_will_do = {
+			factor = 0
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		SOV = {
+				country_event = { id = USSR.10 }
+			}
+          	add_political_power = 50
+			add_stability=0.05
+			custom_effect_tooltip = 5tobureaucracy
+			custom_effect_tooltip = plustopartyhappines
+		}
+	}
+
+	focus = {
+		id = SOV_address_the_party
+		icon = GFX_SOV_adress_the_party
+		x = 5
+		y = 7
+
+		prerequisite = {focus = SOV_Reform_secret_police}
+		mutually_exclusive = { }
+
+		
+		cost = 3
+		ai_will_do = {
+			factor = 0
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+		SOV = {
+				country_event = { id = USSR.10 }
+			}
+			custom_effect_tooltip = 5tobureaucracy
+			custom_effect_tooltip = minustopartyhappines
+		}
+	}
+
+	focus = {
+		id = SOV_Another_victory
+		icon = GFX_SOV_another_vicory
+		x = 0
+		y = 8
+
+		prerequisite = {focus = SOV_quality_over_quantity}
+		prerequisite = {focus = SOV_address_the_party}
+		prerequisite = {focus = SOV_hunt_down_corrupted_people}
+		prerequisite = {focus = SOV_calm_party_factionalism}
+		mutually_exclusive = { }
+		
+		cost = 2
+		ai_will_do = {
+			factor = 0
+		}
+
+		bypass = {
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		completion_reward = {
+			add_stability = 0.20
+			SOV = {
+				country_event = { id = USSR.11 }
+			}
+		}
+	}
+
+
+
+}

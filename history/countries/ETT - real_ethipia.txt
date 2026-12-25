@@ -1,0 +1,39 @@
+﻿capital = 271
+
+#oob = "ETH_2000"
+
+set_politics = {
+    ruling_party = liberalism
+    elections_allowed = no
+    last_election = "2000.01.1"
+    election_frequency = 60
+}
+set_popularities = {
+    socialism = 0
+    eurasian_system = 0
+    reformed_communism = 0
+    totalitarian_socialist = 0
+    social_liberal = 34
+    liberalism = 37
+    conservative = 16
+    monarchist = 8
+    nationalism = 5
+}
+
+add_political_power = 20
+set_stability = 0.60
+set_war_support = 1.0
+add_command_power = 20
+add_manpower = 100000
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 30
+}
+
+
+
+# LEADERS #
+
+#recruit_character = 	
+
+

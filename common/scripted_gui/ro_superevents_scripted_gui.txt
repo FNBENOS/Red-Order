@@ -1,0 +1,16 @@
+scripted_gui = {
+	ro_superevent_ui = {
+		context_type = player_context
+		window_name = "ro_superevent_window"
+
+		visible = {
+			always = yes
+		}
+
+		effects = {
+			ro_se_close_button_click = {
+				clr_country_flag = ro_se_iraq_victory_visible
+			}
+		}
+	}
+}

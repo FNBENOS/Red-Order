@@ -1,0 +1,209 @@
+characters = {
+
+    ## LEADERS ##
+	
+			SOV_Mikhail_Gorbachev = {
+		name = "Mikhail Gorbachev"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Mikhail_Gorbachev.dds"
+			}
+		}
+		country_leader = {
+			ideology = Socialist_Eurasianism
+			traits = { ageing_compromiser }
+			desc = ""
+			expire = "2025.1.1.1"
+			id = -1
+		}
+	}
+			
+		SOV_Eurasian_Communist_Party = {
+		name = "Eurasian Party"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Eurasian_party.dds"
+				small = "gfx/leaders/SOV/Eurasian_party_advisior.dds"
+			}
+		}
+		country_leader = {
+			ideology = Socialist_Eurasianism
+			traits = {}
+			expire = "2025.1.1.1"
+			id = -1
+		}
+		advisor={
+			cost = 100
+			slot = political_advisor
+			idea_token = SOV_Eurasian_Communist_Party
+			allowed = {
+				original_tag = SOV
+			}
+			traits = {
+				foreign_minister 
+			}
+		}
+		
+	}
+
+
+
+
+SOV_vladimir_putin = {
+name = "Vladimir Putin"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Vladimir_putin.dds"
+				small = "gfx/leaders/SOV/putin_advisor.dds"
+			}
+		}
+		country_leader = {
+			ideology = Socialist_Eurasianism
+			traits = {}
+			expire = "2025.1.1.1"
+			id = -1
+		}
+		advisor={
+			cost = 100
+			slot = political_advisor
+			idea_token = SOV_vladimir_putin
+			allowed = {
+				original_tag = SOV
+			}
+			traits = {
+				leader_of_the_intelligance_network 
+			}
+		}
+		
+	}
+	SOV_dmitry_yazov = {
+	name = "Dmitry Yazov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Dimitri_Yazov.dds"
+				small = "gfx/leaders/SOV/Dimitri_Yazov_advisor.dds"
+			}
+			army = {
+				large = "gfx/leaders/SOV/Dimitri_Yazov.dds"
+			}
+		}
+		country_leader = {
+		    desc = YAZOV_DESC
+			ideology = Totalitarianist
+			traits = {}
+			expire = "2025.1.1.1"
+			id = -1
+		}		
+		advisor={
+			cost = 75			
+			slot = army_chief
+			idea_token = SOV_dmitry_yazov
+			allowed = {
+				original_tag = SOV
+			}
+			
+			traits = {
+				army_chief_offensive_1
+			}
+		}
+		field_marshal={
+			traits={offensive_doctrine}
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=2
+			legacy_id=-1
+		}
+	}
+	SOV_nikolai_ryzhkov = {
+	name = "Nikolai Ryzhkov"
+		portraits = {
+			civilian = {
+			large = "gfx/leaders/SOV/Nikolai_Ryzhkov.dds"
+				small = "gfx/leaders/SOV/Nikolai_Ryzhkov_advisor.dds"
+			}
+		}
+		country_leader = {
+		    desc = ""
+			ideology = Reformed_commie
+			traits = {}
+			expire = "2025.1.1.1"
+			id = -1
+		}	
+		advisor={
+			cost = 100
+			slot = political_advisor
+			ideology = Reformed_commie
+			idea_token = SOV_nikolai_ryzhkov
+			allowed = {
+				original_tag = SOV
+			}
+			traits = {
+				leader_of_the_council_of_ministers 
+			}
+		}
+	}
+	SOV_Boris_Pugo = {
+	name = "Boris Pugo"
+		portraits = {
+			civilian = {
+			large = "gfx/leaders/SOV/Boris_Pugo.dds"
+				small = "gfx/leaders/SOV/Boris_Pugo_Adv.dds"
+			}
+		}
+		country_leader = {
+		    desc = ""
+			ideology = socialist
+			traits = {}
+			expire = "2025.1.1.1"
+			id = -1
+		}	
+		advisor={
+			cost = 100
+			slot = political_advisor
+			ideology = socialist
+			idea_token = SOV_nikolai_ryzhkov
+			allowed = {
+				original_tag = SOV
+			}
+			traits = {
+				leader_of_the_council_of_ministers 
+			}
+		}
+	}
+	SOV_patrushev = {
+		portraits = {
+			civilian = {
+				small = "gfx/leaders/SOV/patrushev_advisor.dds"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = political_advisor
+			idea_token = SOV_patrushev
+			allowed = {
+				original_tag = SOV
+			}
+			traits = {
+				kgb_buerocrat
+			}
+		}
+	}
+	SOV_Igor_Rodionov = {
+	name = "Igor Rodionov"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/Dimitri_Yazov.dds"
+			}
+		}
+		country_leader = {
+		    desc = YAZOV_DESC
+			ideology = Totalitarianist
+			traits = {}
+			expire = "2025.1.1.1"
+			id = -1
+		}		
+	}
+}
+

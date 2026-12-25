@@ -1,0 +1,31 @@
+state = {
+	id = 836 # Bale
+	name = "STATE_836"
+	manpower = 800000
+	resources = {
+	}
+	
+	state_category = town
+
+	history = {
+		
+		buildings = {
+			 infrastructure = 2
+		}
+		# Gaba
+		victory_points = { 
+			10775 8
+		}
+		
+		owner = ETH
+		add_core_of = ETH
+		add_core_of = ETT
+
+	}
+
+	provinces = {
+ 		4995 10775 13248
+ 	}
+
+	local_supplies = 0.0 
+}

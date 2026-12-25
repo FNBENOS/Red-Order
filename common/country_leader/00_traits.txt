@@ -1,0 +1,4342 @@
+@tier1_cp_cap_increase = 10
+@tier2_cp_cap_increase = 20
+@tier3_cp_cap_increase = 30
+
+@tier1_cp_cost = 0
+@tier2_cp_cost = 0
+@tier3_cp_cost = 0
+
+@experience_gain_low = 0.03
+@experience_gain_medium = 0.06
+@experience_gain_high = 0.08
+
+@chief_experience_gain_low = 0.20
+@chief_experience_gain_medium = 0.30
+@chief_experience_gain_high = 0.40
+
+@army_chief_factor_1 = 0.42
+@army_chief_factor_2 = 0.68
+@army_chief_factor_3 = 0.84
+
+@navy_chief_factor_1 = 0.31
+@navy_chief_factor_2 = 0.57
+@navy_chief_factor_3 = 0.73
+
+@air_chief_factor_1 = 0.10
+@air_chief_factor_2 = 0.13
+@air_chief_factor_3 = 0.16
+
+@army_command_factor_1 = 0.42
+@army_command_factor_2 = 0.64
+@army_command_factor_3 = 0.86
+
+@navy_command_factor_1 = 0.41
+@navy_command_factor_2 = 0.62
+@navy_command_factor_3 = 0.83
+
+@air_command_factor_1 = 0.40
+@air_command_factor_2 = 0.60
+@air_command_factor_3 = 0.80
+
+leader_traits = {
+
+	comatose = {
+		random = no
+        political_power_factor = -0.3
+        stability_factor = -0.15
+	}
+
+	defender_of_socialism = {
+		random = no
+        political_power_gain = 0.2
+        stability_factor = 0.1
+		drift_defence_factor = 0.2
+	}
+
+	bloody_dog = {
+		random = no
+        stability_factor = -0.05
+		war_support_factor = 0.1
+        compliance_growth = -0.1
+        resistance_growth = 0.15 
+        resistance_damage_to_garrison = 0.1
+	}
+
+	loyal_to_moscow = {
+		random = no
+		political_power_factor = -0.1
+		war_support_factor = 0.1
+        resistance_growth = -0.1
+		party_popularity_stability_factor = 0.2		
+	}
+
+	defender_of_socialist_republic = {
+		random = no
+		surrender_limit = 0.2
+		drift_defence_factor = 0.2
+		targeted_modifier = {
+            tag = CZE
+			defense_bonus_against = 0.1
+        }
+		targeted_modifier = {
+            tag = SLO
+			defense_bonus_against = 0.1
+        }
+	}
+
+	second_gottwald = {
+		random = no
+		political_power_gain = 0.1
+		party_popularity_stability_factor = 0.15
+	}
+
+	popular_reform_leader = {
+		random = no
+ 		political_power_gain = 0.25
+		stability_factor = 0.15
+		research_speed_factor = 0.08
+		industrial_capacity_factory = 0.05
+	}
+
+	president_liberator = {
+		random = no
+		political_power_factor = 0.1
+		stability_factor = 0.05
+		war_support_factor = 0.1
+		war_stability_factor = 0.2
+	}
+	
+	founder_of_resistance = {
+		random = no
+		stability_factor = -0.1
+		political_power_cost = 0.16
+		opinion_gain_monthly_same_ideology_factor = 0.1
+	}
+
+	pragmatic_compromiser = {
+		random = no
+		political_power_factor = 0.1
+		drift_defence_factor = -0.15
+		opinion_gain_monthly_factor = 0.15	
+		democratic_acceptance = 25
+		liberalism_acceptance = 25
+	}
+
+	calculating_pragmatist = {
+		random = no
+        political_power_factor = 0.1
+		stability_factor = 0.05
+		consumer_goods_factor = -0.05
+	}
+
+	liberator_of_Slovaks = {
+		random = no
+        political_power_gain = 0.2
+		war_support_factor = 0.1
+	}
+
+	military_strategist = {
+		random = no
+		war_support_factor = 0.1
+		army_morale_factor = 0.05
+		max_command_power_mult = 0.1
+		command_abilities_cost_factor = -0.15		
+	}	
+
+	skilled_diplomat = {
+		random = no
+		political_power_gain = 0.1
+		opinion_gain_monthly_factor = 0.25
+		improve_relations_maintain_cost_factor = -0.5		
+	}
+
+	skilled_negotiator = {
+		random = no
+        political_power_cost = -0.05
+		party_popularity_stability_factor = 0.15
+		drift_defence_factor = 0.2
+		stability_factor = 0.1
+	}
+
+	slovak_populist = {
+		random = no
+		political_power_factor = 0.1
+		stability_factor = -0.05
+	}
+
+	slovak_lawyer = {
+		random = no
+		political_power_factor = 0.05
+		drift_defence_factor = 0.1
+		compliance_growth = 0.05
+	}
+
+	master_of_normalization = {
+		random = no
+		stability_factor = 0.1
+		resistance_growth = -0.05
+		consumer_goods_factor = -0.03
+	}
+
+	socialist_reformer = {
+		random = no
+		political_power_cost = 0.1
+		research_speed_factor = 0.05
+		consumer_goods_factor = -0.05
+		opinion_gain_monthly_factor = 0.15
+	}
+
+	survivor_of_assassination_attempt = {
+		random = no
+        political_power_gain = 0.1
+		stability_factor = 0.05
+	}
+	
+	declining_mental_health = {
+		random = no
+		political_power_factor = -0.15
+		stability_factor = -0.1
+	}
+	
+	insane = {
+		random = no
+		political_power_factor = -0.2
+		stability_factor = -0.3
+	}
+
+	pahlavi_forerunner = {
+		random = no
+		stability_factor = 0.1
+		army_morale_factor = 0.12
+		party_popularity_stability_factor = 0.12
+		hidden_modifier = {
+			army_attack_factor = 0.2
+			army_defence_factor = 0.2
+			army_attack_speed_factor = 0.1
+		}
+		
+		ai_will_do = { factor = 1 }
+	}
+
+	supreme_shia_islam_whatever_leader = {
+		random = no
+		political_power_gain = 0.25
+		
+		hidden_modifier = {
+			ai_focus_aggressive_factor = 0.5
+			ai_focus_war_production_factor = 0.7
+			army_attack_factor = 0.1
+			ai_desired_divisions_factor = 2
+		}
+	}
+	former_prime_minister = {
+		random = no
+		political_power_gain = 0.25
+		drift_defence_factor = 0.1
+		stability_factor = 0.1
+		surrender_limit = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	capturer_of_the_embassy = {
+		random = no
+		political_power_gain = 0.05
+		army_core_defence_factor = 0.1
+		war_stability_factor = 0.1
+		war_support_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	the_puppeteer = {
+		random = no
+		political_power_factor = 0.05
+		stability_factor = 0.1
+        consumer_goods_factor = 0.05
+		liberalism_acceptance = 40
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	the_beloved_hardliner = {
+		random = no
+		drift_defence_factor = 0.2
+		stability_factor = 0.05
+        political_advisor_cost_factor = -0.25
+		surrender_limit = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	stubborn_trait = {
+		random = no
+		stability_factor = -0.12
+		custom_modifier_tooltip = tt_heavily_stubborn
+		
+		hidden_modifier = {
+			democratic_acceptance = -50
+			liberalism_acceptance = -50
+			opinion_gain_monthly_factor = -0.25
+		}
+	}
+
+	minister_of_education = {
+		random = no
+		research_speed_factor = 0.075
+		production_factory_efficiency_gain_factor 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	chief_of_staff_of_the_presidency = {
+		random = no
+		political_power_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	minister_of_labour = {
+		random = no
+		industrial_capacity_factory = 0.15
+		production_speed_buildings_factor = 0.075
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	minister_of_defence = {
+		random = no
+		experience_gain_army = 0.09
+		army_defence_factor = 0.075	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	minister_of_defence_2 = {
+		random = no
+		experience_gain_army = 0.2
+		army_org_factor = 0.1
+		mobilization_speed = 0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+	minister_of_defence_3 = {
+		random = no
+		experience_gain_army = 0.1
+		stability_factor = 0.05
+		intelligence_agency_defense = 0.1
+		civilian_intel_decryption_bonus = 0.1
+		recon_factor = 0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+	
+	minister_of_public_security = {
+		random = no
+		stability_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+
+	minister_of_public_security_1 = {
+		random = no
+		stability_factor = 0.05
+		drift_defence_factor = 0.1
+		required_garrison_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+
+    minister_of_public_security_2 = {
+		random = no
+		stability_factor = 0.1
+		political_power_factor = -0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	reformist = {
+		random = no
+		political_power_factor = 0.05
+		industrial_capacity_factory = 0.05
+		research_speed_factor = 0.05
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	guerilla_fighter = { # do not use this for big countries, only use it on small countries or rebellions that are at a big disadventage since this trait really op.
+		random = no
+		political_power_factor = -0.75
+		max_command_power_mult = -0.90
+		production_lack_of_resource_penalty_factor = -0.50
+		industrial_capacity_factory = 0.30
+		army_core_defence_factor = 0.075
+		army_defence_against_major_factor = 0.25
+		dig_in_speed_factor = 0.15
+		max_dig_in_factor = -0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	guerilla_fighter_singular = {
+		random = no
+		political_power_factor = -0.4
+		dig_in_speed_factor = 0.1
+		max_dig_in_factor = 0.1
+		
+		ai_will_do = { factor = 1 }
+	}
+	
+	reformist_advisor = {
+		random = no
+		industrial_capacity_factory = 0.10
+		research_speed_factor = 0.05
+		line_change_production_efficiency_factor = 0.20
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	iron_marshal = {
+		random = no
+		party_popularity_stability_factor = 0.05
+		political_power_gain = -0.04
+		offensive_war_stability_factor = 0.1
+		drift_defence_factor = 0.1
+		max_command_power_mult = 0.1
+		command_abilities_cost_factor = -0.15
+		training_time_factor = -0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	soviet_deng_xiaoping = {
+		random = no
+		research_speed_factor = 0.15
+		line_change_production_efficiency_factor = 0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ageing_compromiser = {
+		random = no
+		political_power_gain = -0.05
+		stability_factor = 0.1
+		drift_defence_factor = -0.15
+	}
+	
+	economic_reformist = {
+		random = no
+		industrial_capacity_factory = 0.10
+		research_speed_factor = 0.05
+		line_change_production_efficiency_factor = 0.20
+		stability_factor = -0.08
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	chief_of_industry = {
+		random = no
+		industrial_capacity_factory = 0.05
+		production_speed_buildings_factor = 0.075
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	party_hardliner = {
+		random = no
+		political_power_gain = -0.10
+		stability_factor = 0.08
+		party_popularity_stability_factor = 0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	stauch_leninist = {
+		random = no
+		political_power_gain = -0.15
+		offensive_war_stability_factor = 0.1
+		drift_defence_factor = 0.1
+		communism_drift = 0.01
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	reformist = {
+		random = no
+		political_power_gain = 0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	soviet_patriot = {
+		random = no
+		political_power_gain = 0.15
+		stability_factor = -0.1
+		war_support_factor = 0.05
+		drift_defence_factor = 0.5
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	eurasianist_theorist = {
+		random = no
+		political_power_gain = 0.15
+		stability_factor = -0.1
+		war_support_factor = 0.2
+		drift_defence_factor = 0.5
+		consumer_goods_factor = -0.4
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	collapsed_government = {
+		random = no
+		political_power_gain = -0.15
+		stability_factor = -0.1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	yazovs_civilian_face= {
+		random = no
+		political_power_gain = -0.05
+		stability_factor = -0.1
+		war_support_factor = 0.1
+		drift_defence_factor = 0.25
+		consumer_goods_factor = -0.35
+		mobilization_speed = 0.1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	putins_right_hand= {
+		random = no
+		political_power_gain = 0.2
+		stability_factor = -0.1
+		drift_defence_factor = 0.25
+		decryption_power = 15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	kgb_buerocrat = {
+		random = no
+		political_power_gain = -0.2
+		stability_factor = 0.05
+		operative_slot = 1
+		agency_upgrade_time = -0.15
+		decryption_power = 10
+
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	militarist_advisor = {
+		random = no
+		political_power_gain = -0.015
+		stability_factor = -0.07
+		war_support_factor = 0.1
+		experience_gain_army = 0.03
+		experience_gain_navy = 0.03
+		experience_gain_air = 0.03
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	party_conservative = {
+		random = no
+		political_power_gain = 0.10
+		stability_factor = -0.05
+		drift_defence_factor = 1.0
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	old_bureaucrat = {
+		random = no
+		political_power_gain = 0.35
+		stability_factor = -0.05
+		war_support_factor = -0.075
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	useful_bureaucrat = {
+		random = no
+		political_power_gain = 0.2
+		stability_factor = -0.05
+		war_support_factor = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	leader_of_the_intelligance_network = {
+		random = no
+		stability_factor = -0.05
+		agency_upgrade_time = 0.10
+		intel_network_gain_factor = 0.5
+		operative_slot = 1
+		civilian_intel_to_others = -10
+		airforce_intel_to_others = -10
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	leader_of_the_council_of_ministers = {
+	random = no
+		
+		political_power_factor = -0.010
+		stability_factor = 0.05
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	leader_of_the_council_of_ministers_2 = {
+	random = no
+		
+		political_power_factor = 0.005
+		stability_factor = 0.025
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	secretary_of_homeland_security = {
+	random = no
+		
+		political_power_factor = 0.1
+		drift_defence_factor = 1.0
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	secretary_of_treasury = {
+	random = no
+		
+		opinion_gain_monthly_factor = 0.1
+		consumer_goods_factor = -0.15
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	secretary_of_state = {
+	random = no
+		
+		war_support_factor = 0.1
+		political_power_factor = 0.05
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	prime_minister = {
+		random = no
+		political_power_gain = -0.25
+		stability_factor = 0.075
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	corrupt_politician = {
+		random = no
+		political_power_gain = 0.30
+		consumer_goods_factor = 0.10
+		stability_factor = -0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+        #apartheid minister#
+	proponent_of_apartheid = {
+		random = no
+		stability_factor = 0.1
+		industrial_capacity_factory = -0.075
+		compliance_gain = -0.30
+		resistance_target = 0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	#iraqi troller#
+	chemical_ali = {
+		random = no
+		experience_gain_army = 0.10
+		experience_gain_air = 0.05
+		army_attack_factor = 0.05	
+		compliance_gain = -0.15
+		resistance_target = -0.10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	face_of_neo_baathism = {
+		random = no
+		war_support_factor = 0.3
+		experience_gain_army = 0.01
+		fascism_drift = 0.03
+		communism_drift = 0.01
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	chemical_ali_2 = {
+		random = no
+		experience_gain_army = 0.10
+		experience_gain_air = 0.05
+		army_attack_factor = 0.05	
+		compliance_gain = -0.30
+		resistance_target = -0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	minister_of_finance = {
+		random = no
+		consumer_goods_factor = -0.15
+		production_speed_buildings_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	president = {
+		random = no
+		political_power_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	head_of_central_economic_commission = {
+		random = no
+		production_speed_buildings_factor = 0.05
+		production_factory_max_efficiency_factor = 0.08 
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	head_of_central_economic_commission_1 = {
+		random = no
+		production_factory_efficiency_gain_factor = 0.1
+		consumer_goods_factor = -0.1
+        stability_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	head_of_central_economic_commission_2 = {
+		random = no
+		trade_opinion_factor = 0.1
+		consumer_goods_factor = -0.05
+		industrial_capacity_factory = 0.05
+        stability_factor = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	head_of_central_economic_commission_3 = {
+		random = no
+		trade_opinion_factor = 0.15
+		consumer_goods_factor = -0.2
+		liberalism_drift = 0.1
+        stability_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	puppet_gensec = {
+		random = no
+        political_power_factor = 0.1
+        stability_factor = 0.1
+		war_support_factor = -0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	incompetent = {
+		random = no
+        political_power_factor = -0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	Archbishop_of_Saigon = {
+		random = no
+		political_power_factor = 0.05
+		drift_defence_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	nationalist = {
+		random = no
+		war_support_factor = 0.15
+		stability_factor = -0.10
+		production_speed_arms_factory_factor = 0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	nationalist_2 = {
+		random = no
+		war_support_factor = 0.20
+		stability_factor = -0.05
+		production_speed_arms_factory_factor = 0.20
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	populist = {
+	random = no
+		
+		political_power_factor = -0.1
+		stability_factor = 0.15
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+	
+	head_of_intel = {
+	random = no
+		
+		political_power_factor = 0.05
+		stability_factor = 0.1
+		army_morale_factor = 0.10
+		resistance_growth = -0.05
+		resistance_damage_to_garrison = -0.10
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}		
+	
+	head_of_secret_police = {
+	random = no
+		
+		political_power_factor = 0.05
+		army_morale_factor = 0.075
+		resistance_growth = -0.05
+		resistance_damage_to_garrison = -0.10
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}		
+
+	head_of_secret_police_lar = {
+	random = no
+		
+		political_power_factor = 0.05
+		army_morale_factor = 0.075
+		resistance_growth = -0.05
+		resistance_damage_to_garrison = -0.10
+		operative_slot = 1
+		root_out_resistance_effectiveness_factor = 0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}		
+
+	wealthy_businessman = {
+		random = no
+		production_speed_buildings_factor = 0.05
+		production_speed_synthetic_refinery_factor = 0.10		
+		political_power_gain = -0.25
+		fuel_gain_factor = 0.25
+		fuel_gain_factor_from_states = 0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	croat_serb_nationalist = {
+		random = no
+		
+		war_support_factor = 0.20
+		conscription = 0.005
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	banker = {
+		random = no
+		
+		consumer_goods_factor = -0.07
+		production_speed_buildings_factor = 0.05		
+		line_change_production_efficiency_factor = 0.10
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	banker_2 = {
+		random = no
+		
+		political_power_factor = 0.05
+		consumer_goods_factor = -0.15
+		production_speed_buildings_factor = 0.10		
+		line_change_production_efficiency_factor = 0.10
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	president_for_life = {
+		random = no
+		
+		political_power_factor = 0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	loyal_politician = {
+		random = no
+		
+		political_power_factor = 0.05
+		stability_factor = 0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	the_ghost = {
+		random = no
+		
+		stability_factor = -0.2
+		army_core_attack_factor = 0.1
+		army_core_defence_factor = 0.1
+		hidden_modifier = {
+			army_speed_factor = -0.15
+			army_attack_speed_factor = -0.1
+		}
+	}
+
+	symbol_of_unity_and_stability = {
+		random = no
+		
+		political_power_factor = 0.05
+		stability_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+    
+	servant_of_the_people = {
+		random = no
+		
+		industrial_capacity_factory = 0.05
+		political_power_factor = 0.1
+		party_popularity_stability_factor = 0.2
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ideologue_vin = {
+		random = no
+		
+		political_power_factor = 0.1
+		party_popularity_stability_factor = 0.1
+		war_support_factor = 0.05
+		drift_defence_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	GaoSilver = {
+		random = no
+		political_power_factor = 0.02
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	son_of_heaven_vin = {
+		random = no
+		
+		political_power_factor = 0.05
+		war_support_factor = 0.025
+		stability_factor = 0.025
+		army_morale_factor = 0.025
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	The_Cosmic_Prophet = {
+		random = no
+		
+		drift_defence_factor = 0.1
+		party_popularity_stability_factor = 0.05
+		production_speed_buildings_factor = 0.05
+		consumer_goods_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	imperial_chancellor = {
+		random = no
+		
+		political_power_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	tech_minister_vin = {
+		random = no
+		
+		research_speed_factor = 0.1
+		scientist_research_bonus_factor = 0.1
+		military_industrial_organization_research_bonus = 0.1
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+
+	heir_of_vo_van_kiet = {
+		random = no
+		
+		industrial_capacity_factory = 0.05
+		trade_opinion_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	heir_of_vo_van_kiet_1 = {
+		random = no
+		
+		industrial_capacity_factory = 0.1
+		trade_opinion_factor = 0.05
+		stability_factor = 0.07
+		industrial_capacity_dockyard = 0.05
+		reformed_communism_drift = 0.01
+	    social_democracy_drift = 0.01
+		socialism_drift = 0.01
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	serbian_ultranationalist = {
+	random = no
+		
+		political_power_factor = 0.1
+		conscription_factor = -0.20
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}		
+
+	croat_communist = {
+	random = no
+		
+		conscription = 0.01
+		weekly_manpower = 1000
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+
+	computer_designer = {
+	random = no
+		
+		political_power_gain = -0.35
+		research_speed_factor = 0.20
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+
+	religious_leader = {
+	random = no
+		
+		political_power_factor = 0.10
+		army_morale_factor = 0.10
+		research_speed_factor = -0.05
+		
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	trade_unionist = {
+		random = no
+		
+		industrial_capacity_factory = 0.10
+		consumer_goods_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}		
+	
+	youth_leader = {
+		random = no
+		
+		conscription = 0.01
+		army_morale_factor = 0.10
+		
+		ai_will_do = {
+			factor = 1
+		}	
+	}
+
+	autonomist = {
+		random = no
+		
+		conscription = 0.01
+		stability_factor = 0.20
+		political_power_factor = -0.15
+		
+		ai_will_do = {
+			factor = 1
+		}	
+	}
+	
+	foreign_minister = {
+		random = no
+		
+		trade_opinion_factor = 0.3
+		opinion_gain_monthly_factor = 0.3
+		improve_relations_maintain_cost_factor = -0.5
+		political_power_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}	
+	}
+	
+	joe = {
+		random = no
+		
+		custom_modifier_tooltip = joe_ice_cream
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	puppet_king = {
+		random = no
+		
+		political_power_factor = -0.35
+		stability_factor = -0.40
+		cic_to_overlord_factor = 0.5
+		mic_to_overlord_factor = 0.5
+		extra_trade_to_overlord_factor = 0.3
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ideologue = {
+		random = no
+		
+		political_power_factor = 0.10
+		party_popularity_stability_factor = 0.3
+		drift_defence_factor = 0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	liquor_problem = {
+		random = no
+		
+		political_power_factor = -0.15
+		stability_factor = -0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	regional_leader = {
+		random = no
+		
+		conscription = 0.02
+		stability_factor = 0.20
+		political_power_factor = -0.20
+		compliance_gain = 0.020
+		
+		ai_will_do = {
+			factor = 1
+		}	
+	}
+		
+	vojda_1 = {
+		random = no
+		
+		conscription_factor	= -0.10
+		fascism_drift = 0.01
+		drift_defence_factor = 0.50
+		command_power_gain_mult = 0.15
+	
+		
+		ai_will_do = {
+			factor = 1
+		}	
+	}	
+
+	vojda_2 = {
+		random = no
+		
+		conscription_factor	= -0.10
+		command_power_gain_mult = 0.15
+		fascism_drift = 0.02
+		drift_defence_factor = 0.50
+		army_core_defence_factor = 0.1		
+		production_speed_arms_factory_factor = 0.15 
+
+		
+		ai_will_do = {
+			factor = 1
+		}	
+	}	
+
+	vojda_3 = {
+		random = no
+		
+		conscription_factor	= -0.10
+		command_power_gain_mult = 0.25
+		fascism_drift = 0.02
+		drift_defence_factor = 0.50
+		army_core_defence_factor = 0.1		
+		production_speed_arms_factory_factor = 0.25 
+		weekly_manpower = 1000 
+
+		
+		ai_will_do = {
+			factor = 1
+		}	
+	}	
+	
+	second_father_of_the_state = {
+		random = no
+		command_power_gain_mult = 0.25
+		drift_defence_factor = 0.50
+		weekly_manpower = 1000 		
+		stability_factor = 0.15
+	}
+
+	democratic_activist = {
+		random = no
+		drift_defence_factor = -0.25
+		stability_factor = 0.15
+		liberalism_drift = 0.01
+		social_democracy_drift = 0.01
+		democratic_drift = 0.01
+	}	
+	
+	lgbt_activist = {
+		random = no
+		stability_factor = -0.15
+		political_power_factor = 0.05
+		conscription_factor = 0.05
+	}	
+
+	problem_solver = {
+		random = no
+		stability_factor = 0.1
+		production_factory_efficiency_gain_factor = 0.05
+		communism_drift = 0.05
+	}	
+
+	reform_patriot = {
+		random = no
+		political_power_factor = 0.05
+		war_stability_factor = 0.15
+		weekly_casualties_war_support = 0.005
+		conscription = 0.02
+	}		
+
+	new_labour_trait = {
+		random = no
+	}
+
+	old_labour_trait = {
+		random = no
+	}
+	radical_trait = {
+		random = no
+	}
+
+	queen_eli_trait = {
+		random = no
+		political_power_factor = -0.1
+        army_morale_factor = 0.1
+	}
+
+	Dennis_Skinner_trait = {
+		random = no
+		drift_defence_factor = 0.025
+		political_power_factor = 0.025
+		industrial_capacity_dockyard = 0.025
+		industrial_capacity_factory = 0.025
+	}
+
+	Alistair_Darling_trait = {
+		random = no
+
+		consumer_goods_factor = -0.15
+		industrial_capacity_factory = -0.05
+	}
+
+	Harriet_Harman_trait = {
+
+		random = no
+
+		political_power_factor = 0.05
+		drift_defence_factor = 0.05
+	}
+
+	brown_trait = {
+		random = no
+		
+		political_power_factor = 0.05
+		socialism_drift = -0.01
+		drift_defence_factor = 0.05
+		party_popularity_stability_factor = 0.05
+	}
+
+	blair_trait = {
+		random = no
+		political_power_factor = 0.1
+		liberalism_drift = 0.01
+		drift_defence_factor = 0.1
+	}
+
+	America_Poodle = {
+		random = no
+		targeted_modifier = {
+             tag = USA
+             extra_trade_to_target_factor = 0.1
+              trade_cost_for_target_factor = -0.1
+           }
+		   	targeted_modifier = {
+             tag = FRA
+             extra_trade_to_target_factor = -0.1
+              trade_cost_for_target_factor = +0.1
+           }
+		trade_opinion_factor = 0.1
+		liberalism_drift = 0.1
+	}
+
+	red_ken_trait = {
+		political_power_factor = 0.1
+		socialism_drift = 0.01
+		drift_defence_factor = 0.1
+	}
+
+	new_thatcher_trait = {
+		political_power_factor = 0.05
+		democratic_drift = 0.05
+		liberalism_acceptance = 25
+        democratic_acceptance = 25
+	}
+
+	redwood_trait = {
+		political_power_factor = 0.05
+		drift_defence_factor = 0.1
+       trade_opinion_factor = 0.05
+       communism_acceptance= -25
+        reformed_communism_acceptance = -25
+
+	}
+	
+	michael_howard_trait = {
+		stability_factor = 0.03
+		political_power_factor = -0.05
+		party_popularity_stability_factor = 0.05
+	}
+
+	Michael_Portillo_trait = {
+		consumer_goods_factor = -0.075
+		initiative_factor = 0.025
+	}
+
+	francis_maude_trait = {
+		drift_defence_factor = 0.05
+	}
+
+	Jeremy_Corbyn_trait = {
+		political_power_factor = 0.1
+		socialism_drift = 0.01
+	}
+
+	George_Galloway_trait = {
+		drift_defence_factor = 0.05
+	}
+
+	John_McDonnell_trait = {
+		production_speed_buildings_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.03
+	}
+
+	london_mayor_linvingstone_trait = {
+		random = no
+		political_power_factor = 0.05
+	}
+	london_mayor_norris_trait = {
+		random = no
+		political_power_factor = 0.05
+	}
+	london_mayor_dobson_trait = {
+		random = no
+		political_power_factor = 0.05
+	}
+	roderic_lyne_trait = {
+		random = no
+		opinion_gain_monthly_factor = 0.15
+	}
+	anthony_galsworthy_trait = {
+		random = no
+		opinion_gain_monthly_factor = 0.15
+	}
+	rob_young_trait = {
+		random = no
+		opinion_gain_monthly_factor = 0.15
+	}
+	hilary_synnott_trait = {
+		random = no
+		opinion_gain_monthly_factor = 0.15
+	}
+	alastair_campbell_trait = {
+		random = no
+		political_power_gain = 0.1
+		war_support_factor = 0.1
+		social_democracy_drift = 0.01
+		justify_war_goal_time = -0.1
+	}
+	robin_cook_trait = {
+		random = no
+		guarantee_cost = -0.1
+		justify_war_goal_time = -0.05
+		opinion_gain_monthly = 5
+		send_volunteer_size = 2
+	}
+	gordon_brown_trait = {
+		random = no
+		consumer_goods_factor = -0.1
+		industrial_capacity_factory = 0.05
+	}
+
+	jack_straw_trait = {
+		random = no
+		stability_factor = 0.05
+		political_power_factor = 0.1
+	}
+	john_presscot_trait = {
+		political_power_factor = -0.1
+	}
+	
+	iranian_collaborator = {
+		random = no
+		stability_factor = -0.3
+		targeted_modifier = {
+			tag = PER
+			extra_trade_to_target_factor = 0.25
+		}
+	}
+
+	
+	
+	### Military Minister Traits
+	
+	# 1 is worst, 3 is best
+
+	army_chief_defensive_1 = { # +5 Defensive efficiency
+		sprite = 9
+		army_defence_factor = 0.05
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_defensive_2 = { # +10 Defensive efficiency
+		sprite = 9
+		army_defence_factor = 0.1
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_defensive_3 = { # +15 Defensive efficiency
+		sprite = 9
+		army_defence_factor = 0.15
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_chief_offensive_1 = { # +5 Offensive efficiency
+		sprite = 7
+		army_attack_factor = 0.05
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_offensive_2 = { # +10 Offensive efficiency
+		sprite = 7
+		army_attack_factor = 0.1
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_offensive_3 = { # +15 Offensive efficiency
+		sprite = 7
+		army_attack_factor = 0.15
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	army_chief_old_guard = { # Rate at which field experience is gained decreases by 10%
+		sprite = 5 # Should not need sprite, should mostly be secondary
+		experience_gain_army = @chief_experience_gain_low
+		max_command_power = 10
+
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_drill_1 = { # Decreases training time for ground units
+		sprite = 5
+		training_time_army_factor = -0.05
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_drill_2 = { # Decreases training time for ground units
+		sprite = 5
+		training_time_army_factor = -0.1
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_drill_3 = { # Decreases training time for ground units
+		sprite = 5
+		training_time_army_factor = -0.15
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_chief_reform_1 = {
+		sprite = 5
+		experience_gain_army = @chief_experience_gain_low
+		experience_gain_army_factor = 0.05
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_reform_2 = {
+		sprite = 5
+		experience_gain_army = @chief_experience_gain_medium
+		experience_gain_army_factor = 0.1
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_reform_3 = {
+		sprite = 5
+		experience_gain_army = @chief_experience_gain_high
+		experience_gain_army_factor = 0.15
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_chief_organizational_1 = { # Ground units get 4 more Organization
+		sprite = 5
+		army_org_factor = 0.04
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_organizational_2 = { # Ground units get 8 more Organization
+		sprite = 5
+		army_org_factor = 0.08
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_organizational_3 = { # Ground units get 12 more Organization
+		sprite = 5
+		army_org_factor = 0.12
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	army_chief_planning_1 = { #
+		sprite = 5
+		planning_speed = 0.05
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_planning_2 = { #
+		sprite = 5
+		planning_speed = 0.10
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_planning_3 = { #
+		sprite = 5
+		planning_speed = 0.15
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	army_chief_morale_1 = { # Ground units get 4 more Morale
+		sprite = 5
+		out_of_supply_factor = -0.03
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_morale_2 = { # Ground units get 8 more Morale
+		sprite = 5
+		out_of_supply_factor = -0.06
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_morale_3 = { # Ground units get 12 more Morale
+		sprite = 5
+		out_of_supply_factor = -0.09
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_chief_maneuver_1 = { # Ground units move 5% faster
+		sprite = 5
+		army_speed_factor = 0.05
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_maneuver_2 = { # Ground units move 10% faster
+		sprite = 5
+		army_speed_factor = 0.1
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_maneuver_3 = { # Ground units move 15% faster
+		sprite = 5
+		army_speed_factor = 0.15
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	army_chief_entrenchment_1 = {
+		sprite = 5
+		max_dig_in = 3
+		mobilization_speed = -0.02
+		experience_gain_army = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_chief_entrenchment_2 = {
+		sprite = 5
+		max_dig_in = 5
+		mobilization_speed = -0.04
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_chief_entrenchment_3 = {
+		sprite = 5
+		max_dig_in = 7
+		mobilization_speed = -0.06
+		experience_gain_army = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_entrenchment_1 = { # Ground units entrench n% faster
+		sprite = 9
+		dig_in_speed_factor = 0.08
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_entrenchment_2 = { # Ground units entrench 8% faster
+		sprite = 9
+		dig_in_speed_factor = 0.16
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_entrenchment_3 = { # Ground units entrench 12% faster
+		sprite = 9
+		dig_in_speed_factor = 0.24
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_armored_1 = { # +4 armor efficiency
+		sprite = 8
+		army_armor_attack_factor = 0.05
+	    army_armor_defence_factor = 0.05
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_armored_2 = { # +8 armor efficiency
+		sprite = 8
+		army_armor_attack_factor = 0.1
+	    army_armor_defence_factor = 0.1
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_armored_3 = { # +12 armor efficiency
+		sprite = 8
+		army_armor_attack_factor = 0.15
+	    army_armor_defence_factor = 0.15
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_artillery_1 = { # +4 artillery efficiency
+		sprite = 16
+		army_artillery_attack_factor = 0.1
+		army_artillery_defence_factor = 0.05
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_artillery_2 = { # +8 artillery efficiency
+		sprite = 16
+		army_artillery_attack_factor = 0.15
+		army_artillery_defence_factor = 0.1
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_artillery_3 = { # +12 artillery efficiency
+		sprite = 16
+		army_artillery_attack_factor = 0.2
+		army_artillery_defence_factor = 0.15
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_infantry_1 = { # +4 infantry efficiency
+		sprite = 5
+		army_infantry_attack_factor = 0.05
+		army_infantry_defence_factor = 0.1
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_infantry_2 = { # +8 infantry efficiency
+		sprite = 5
+		army_infantry_attack_factor = 0.1
+		army_infantry_defence_factor = 0.15
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_infantry_3 = { # +12 infantry efficiency
+		sprite = 5
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.2
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_commando_1 = { # +4 paratrooper/marine/mountain efficiency
+		sprite = 5
+		special_forces_attack_factor = 0.05
+		special_forces_cap_flat = 3
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_commando_2 = { # +8 paratrooper/marine/mountain efficiency
+		sprite = 5
+		special_forces_attack_factor = 0.10
+		special_forces_cap_flat = 6
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_commando_3 = { # +12 paratrooper/marine/mountain efficiency
+		sprite = 5
+		special_forces_attack_factor = 0.15
+		special_forces_cap_flat = 10
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_cavalry_1 = { # +4 cavalry/motorized efficiency
+		sprite = 17
+		cavalry_attack_factor = 0.05
+		cavalry_defence_factor = 0.05
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_cavalry_2 = { # +8 cavalry/motorized efficiency
+		sprite = 17
+		cavalry_attack_factor = 0.1
+		cavalry_defence_factor = 0.1
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_cavalry_3 = { # +12 cavalry/motorized efficiency
+		sprite = 17
+		cavalry_attack_factor = 0.15
+		cavalry_defence_factor = 0.15
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	army_CombinedArms_1 = { # +4 cavalry/motorized efficiency
+		sprite = 8
+		motorized_attack_factor = 0.05
+		motorized_defence_factor = 0.05
+		mechanized_attack_factor = 0.05
+		mechanized_defence_factor = 0.05
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_CombinedArms_2 = { # +8 cavalry/motorized efficiency
+		sprite = 8
+		motorized_attack_factor = 0.1
+		motorized_defence_factor = 0.1
+		mechanized_attack_factor = 0.1
+		mechanized_defence_factor = 0.1
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_CombinedArms_3 = { # +12 cavalry/motorized efficiency
+		sprite = 8
+		motorized_attack_factor = 0.15
+		motorized_defence_factor = 0.15
+		mechanized_attack_factor = 0.15
+		mechanized_defence_factor = 0.15
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_regrouping_1 = { # Org regenerates 4% faster
+		sprite = 5
+		army_morale_factor = 0.04
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_regrouping_2 = { # Org regenerates 8% faster
+		sprite = 5
+		army_morale_factor = 0.08
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_regrouping_3 = { # Org regenerates 12% faster
+		sprite = 5
+		army_morale_factor = 0.12
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_concealment_1 = { # Ground units take less damage from air attacks
+		sprite = 9
+		enemy_army_bonus_air_superiority_factor = -0.05
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_concealment_2 = { # Ground units take less damage from air attacks
+		sprite = 9
+		enemy_army_bonus_air_superiority_factor = -0.10
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_concealment_3 = { # Ground units take less damage from air attacks
+		sprite = 9
+		enemy_army_bonus_air_superiority_factor = -0.15
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_logistics_1 = {  # Ground units suffer 4% less attrition
+		sprite = 6
+		attrition = -0.04
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_logistics_2 = {  # Ground units suffer 8% less attrition
+		sprite = 6
+		attrition = -0.08
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_logistics_3 = {  # Ground units suffer 12% less attrition
+		sprite = 6
+		attrition = -0.12
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	army_radio_intelligence_1 = {
+		random = no
+		sprite = 15
+		civilian_intel_factor = 0.03
+		army_intel_factor = 0.03
+		navy_intel_factor = 0.03
+		airforce_intel_factor = 0.03		
+		initiative_factor = 0.02
+
+		#experience_gain_army = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_radio_intelligence_2 = {
+		random = no
+		sprite = 15
+		civilian_intel_factor = 0.06
+		army_intel_factor = 0.06
+		navy_intel_factor = 0.06
+		airforce_intel_factor = 0.06		
+		initiative_factor = 0.04
+
+		#experience_gain_army = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = 4
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_radio_intelligence_3 = {
+		random = no
+		sprite = 15
+		civilian_intel_factor = 0.09
+		army_intel_factor = 0.09
+		navy_intel_factor = 0.09
+		airforce_intel_factor = 0.09		
+		initiative_factor = 0.06
+
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = 6
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	army_german_ground_commander = { #FIN-specific, considered Genius (tier 3)
+		sprite = 5
+		amphibious_invasion = 0.1
+		paradrop_organization_factor = 0.1
+		army_infantry_attack_factor = 0.05
+		max_command_power = 60
+
+		#experience_gain_army = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_chief_reform_1 = {  # Rate at which air experience is gained increases by 5%
+		sprite = 1
+		experience_gain_air = @chief_experience_gain_low
+		experience_gain_air_factor = 0.05
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_chief_reform_2 = {  # Rate at which air experience is gained increases by 10%
+		sprite = 1
+		experience_gain_air = @chief_experience_gain_medium
+		experience_gain_air_factor = 0.10
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_chief_reform_3 = {  # Rate at which air experience is gained increases by 15%
+		sprite = 1
+		experience_gain_air = @chief_experience_gain_high
+		experience_gain_air_factor = 0.15
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_chief_safety_1 = {  # Rate of air accidents reduced by 5%
+		sprite = 1
+		air_accidents_factor = -0.05
+		experience_gain_air = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_chief_safety_2 = {  # Rate of air accidents reduced by 10%
+		sprite = 1
+		air_accidents_factor = -0.1
+		experience_gain_air = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_chief_safety_3 = {  # Rate of air accidents reduced by 15%
+		sprite = 1
+		air_accidents_factor = -0.15
+		experience_gain_air = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	air_chief_old_guard = {
+		sprite = 1
+		experience_gain_air = @chief_experience_gain_medium
+		max_command_power = 10
+
+		ai_will_do = {
+			factor = 0.25
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_chief_night_operations_1 = {
+		sprite = 1
+		air_night_penalty = -0.1
+		experience_gain_air = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_chief_night_operations_2 = {
+		sprite = 1
+		air_night_penalty = -0.2
+		experience_gain_air = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_chief_night_operations_3 = {
+		sprite = 1
+		air_night_penalty = -0.3
+		experience_gain_air = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_chief_ground_support_1 = {  # Air superiority impact on land units improved by 5%
+		sprite = 2
+		army_bonus_air_superiority_factor = 0.05
+		experience_gain_air = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_chief_ground_support_2 = {  # Air superiority impact on land units improved by 10%
+		sprite = 2
+		army_bonus_air_superiority_factor = 0.1
+		experience_gain_air = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_chief_ground_support_3 = {  # Air superiority impact on land units improved by 15%
+		sprite = 2
+		army_bonus_air_superiority_factor = 0.15
+		experience_gain_air = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	# using factor in stead of values because it is applied in ALL weathers (means bonus in good weather)
+	air_chief_all_weather_1 = {  # +5 bad weather air efficiency
+		sprite = 1
+		air_weather_penalty = -0.1
+		experience_gain_air = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_chief_all_weather_2 = {  # +10 bad weather air efficiency
+		sprite = 1
+		air_weather_penalty = -0.2
+		experience_gain_air = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_chief_all_weather_3 = {  # +15 bad weather air efficiency
+		sprite = 1
+		air_weather_penalty = -0.3
+		experience_gain_air = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @air_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_air_combat_training_1 = {  # Chance of ace generating is increased by 5%
+		sprite = 1
+		air_ace_generation_chance_factor = 0.05
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_air_combat_training_2 = {  # Chance of ace generating is increased by 10%
+		sprite = 1
+		air_ace_generation_chance_factor = 0.1
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_air_combat_training_3 = {  # Chance of ace generating is increased by 15%
+		sprite = 1
+		air_ace_generation_chance_factor = 0.15
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	air_naval_strike_1 = {
+		sprite = 2
+		naval_strike_attack_factor = 0.02
+		naval_strike_targetting_factor = 0.02
+		naval_strike_agility_factor = 0.02
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_naval_strike_2 = {
+		sprite = 2
+		naval_strike_attack_factor = 0.03
+		naval_strike_targetting_factor = 0.03
+		naval_strike_agility_factor = 0.03
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_naval_strike_3 = {
+		sprite = 2
+		naval_strike_attack_factor = 0.05
+		naval_strike_targetting_factor = 0.05
+		naval_strike_agility_factor = 0.05
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_bomber_interception_1 = {
+		sprite = 1
+		air_intercept_efficiency = 0.05
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_bomber_interception_2 = {
+		sprite = 1
+		air_intercept_efficiency = 0.10
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_bomber_interception_3 = {
+		sprite = 1
+		air_intercept_efficiency = 0.15
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_air_superiority_1 = {
+		sprite = 1
+		air_superiority_efficiency = 0.05
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_air_superiority_2 = {
+		sprite = 1
+		air_superiority_efficiency = 0.1
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_air_superiority_3 = {
+		sprite = 1
+		air_superiority_efficiency = 0.15
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_close_air_support_1 = {
+		sprite = 1
+		air_cas_efficiency = 0.05
+		ground_attack_factor = 0.03
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_close_air_support_2 = {
+		sprite = 1
+		air_cas_efficiency = 0.1
+		ground_attack_factor = 0.05
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_close_air_support_3 = {
+		sprite = 1
+		air_cas_efficiency = 0.15
+		ground_attack_factor = 0.08
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_strategic_bombing_1 = {
+		sprite = 2
+		air_strategic_bomber_defence_factor = 0.01
+		air_strategic_bomber_bombing_factor = 0.03
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_strategic_bombing_2 = {
+		sprite = 2
+		air_strategic_bomber_defence_factor = 0.02
+		air_strategic_bomber_bombing_factor = 0.05
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_strategic_bombing_3 = {
+		sprite = 2
+		air_strategic_bomber_defence_factor = 0.03
+		air_strategic_bomber_bombing_factor = 0.09
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	air_tactical_bombing_1 = {
+		sprite = 2
+		air_cas_present_factor = 0.1
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_tactical_bombing_2 = {
+		sprite = 2
+		air_cas_present_factor = 0.15
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_tactical_bombing_3 = {
+		sprite = 2
+		air_cas_present_factor = 0.2
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	air_airborne_1 = {
+		sprite = 1
+		paradrop_organization_factor = 1.20
+		paratrooper_aa_defense = 0.1
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	air_airborne_2 = {
+		sprite = 1
+		paradrop_organization_factor = 1.80
+		paratrooper_aa_defense = 0.15
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	air_airborne_3 = {
+		sprite = 1
+		paradrop_organization_factor = 2.40
+		paratrooper_aa_defense = 0.25
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	air_pilot_training_1 = {
+		sprite = 1
+		air_training_xp_gain_factor = 0.05
+		#experience_gain_air = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+	air_pilot_training_2 = {
+		sprite = 1
+		air_training_xp_gain_factor = 0.1
+		#experience_gain_air = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+	air_pilot_training_3 = {
+		sprite = 1
+		air_training_xp_gain_factor = 0.15
+		#experience_gain_air = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_chief_naval_aviation_1 = {
+		sprite = 1
+		navy_carrier_air_attack_factor = 0.03
+		navy_carrier_air_targetting_factor = 0.03
+		navy_carrier_air_agility_factor = 0.04
+		experience_gain_navy = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_chief_naval_aviation_2 = {
+		sprite = 1
+		navy_carrier_air_attack_factor = 0.06
+		navy_carrier_air_targetting_factor = 0.07
+		navy_carrier_air_agility_factor = 0.08
+		experience_gain_navy = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_chief_naval_aviation_3 = {
+		sprite = 1
+		navy_carrier_air_attack_factor = 0.1
+		navy_carrier_air_targetting_factor = 0.12
+		navy_carrier_air_agility_factor = 0.15
+		experience_gain_navy = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_chief_decisive_battle_1 = {
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.05
+		navy_capital_ship_defence_factor = 0.05
+		navy_screen_attack_factor = 0.05
+		navy_screen_defence_factor = 0.05
+		experience_gain_navy = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_chief_decisive_battle_2 = {
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.1
+		navy_capital_ship_defence_factor = 0.1
+		navy_screen_attack_factor = 0.1
+		navy_screen_defence_factor = 0.1
+		experience_gain_navy = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_chief_decisive_battle_3 = {
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		navy_screen_attack_factor = 0.15
+		navy_screen_defence_factor = 0.15
+		experience_gain_navy = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_chief_commerce_raiding_1 = {
+		sprite = 3
+		convoy_raiding_efficiency_factor = 0.1
+		experience_gain_navy = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_chief_commerce_raiding_2 = {
+		sprite = 3
+		convoy_raiding_efficiency_factor = 0.15
+		experience_gain_navy = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_chief_commerce_raiding_3 = {
+		sprite = 3
+		convoy_raiding_efficiency_factor = 0.2
+		experience_gain_navy = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	navy_chief_old_guard = {
+		sprite = 3
+		experience_gain_navy = @chief_experience_gain_medium
+
+		max_command_power = 10
+
+		ai_will_do = {
+			factor = 0.25
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	navy_chief_reform_1 = {
+		sprite = 3
+		experience_gain_navy = @chief_experience_gain_low
+		experience_gain_navy_factor = 0.05
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_chief_reform_2 = {
+		sprite = 3
+		experience_gain_navy = @chief_experience_gain_medium
+		experience_gain_navy_factor = 0.1
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_chief_reform_3 = {
+		sprite = 3
+		experience_gain_navy = @chief_experience_gain_high
+		experience_gain_navy_factor = 0.15
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	navy_chief_maneuver_1 = { # Naval units move 5% faster
+		sprite = 3
+		naval_speed_factor = 0.05
+		experience_gain_navy = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_chief_maneuver_2 = { # Naval units move 10% faster
+		sprite = 3
+		naval_speed_factor = 0.1
+		experience_gain_navy = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_chief_maneuver_3 = { # Naval units move 15% faster
+		sprite = 3
+		naval_speed_factor = 0.15
+		experience_gain_navy = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_anti_submarine_1 = {
+		sprite = 4
+		navy_submarine_detection_factor = 0.1
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_anti_submarine_2 = {
+		sprite = 4
+		navy_submarine_detection_factor = 0.15
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_anti_submarine_3 = {
+		sprite = 4
+		navy_submarine_detection_factor = 0.2
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_naval_air_defense_1 = {
+		sprite = 3
+		navy_anti_air_attack_factor = 0.08
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_naval_air_defense_2 = {
+		sprite = 3
+		navy_anti_air_attack_factor = 0.15
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_naval_air_defense_3 = {
+		sprite = 3
+		navy_anti_air_attack_factor = 0.2
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_fleet_logistics_1 = {
+		sprite = 6
+		navy_max_range_factor = 0.05
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_fleet_logistics_2 = {
+		sprite = 6
+		navy_max_range_factor = 0.10
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_fleet_logistics_3 = {
+		sprite = 6
+		navy_max_range_factor = 0.15
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_amphibious_assault_1 = {
+		sprite = 3
+		amphibious_invasion = 0.05
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_amphibious_assault_2 = {
+		sprite = 3
+		amphibious_invasion = 0.1
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_amphibious_assault_3 = {
+		sprite = 3
+		amphibious_invasion = 0.15
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_submarine_1 = {
+		sprite = 4
+		navy_submarine_attack_factor = 0.1
+		navy_submarine_defence_factor = 0.05
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_submarine_2 = {
+		sprite = 4
+		navy_submarine_attack_factor = 0.15
+		navy_submarine_defence_factor = 0.1
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_submarine_3 = {
+		sprite = 4
+		navy_submarine_attack_factor = 0.2
+		navy_submarine_defence_factor = 0.15
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_capital_ship_1 = {
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.05
+		navy_capital_ship_defence_factor = 0.05
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_capital_ship_2 = {
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.1
+		navy_capital_ship_defence_factor = 0.1
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_capital_ship_3 = {
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+
+	navy_screen_1 = {
+		sprite = 3
+		navy_screen_attack_factor = 0.05
+		navy_screen_defence_factor = 0.1
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_screen_2 = {
+		sprite = 3
+		navy_screen_attack_factor = 0.1
+		navy_screen_defence_factor = 0.15
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_screen_3 = {
+		sprite = 3
+		navy_screen_attack_factor = 0.15
+		navy_screen_defence_factor = 0.2
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	navy_carrier_1 = {
+		sprite = 3
+		sortie_efficiency = 0.1
+		#experience_gain_navy = @experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_carrier_2 = {
+		sprite = 3
+		sortie_efficiency = 0.15
+		#experience_gain_navy = @experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_carrier_3 = {
+		sprite = 3
+		sortie_efficiency = 0.2
+		#experience_gain_navy = @experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				has_navy_size = { unit = carrier size < 1 }
+			}
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+	
+	## industrial concern ##
+	
+	railway_company = {
+	random = no
+		
+		production_speed_rail_way_factor = 0.15
+		production_speed_supply_node_factor = 0.2
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	mbt_designer = {
+	random = no
+		
+		equipment_bonus = {
+			mbt_tank_equipment = {
+				build_cost_ic = -0.15
+				soft_attack = 0.05
+				reliability = 0.05
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	arty_designer = {
+	random = no
+		
+		equipment_bonus = {
+			towed_artillery_equipment = {
+				build_cost_ic = 0.05
+				soft_attack = 0.05
+				reliability = 0.05
+			}
+			motorised_artillery_equipment = {
+				build_cost_ic = 0.05
+				soft_attack = 0.05
+				reliability = 0.05
+			}
+			rocket_artillery_equipment = {
+				build_cost_ic = 0.05
+				soft_attack = 0.05
+				reliability = 0.05
+			}			
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	plane_designer = {
+	random = no
+		
+		equipment_bonus = {
+			fighter_equipment = {
+				build_cost_ic = -0.1
+				air_agility = 0.10
+				reliability = 0.05
+			}
+			attacker_equipment = {
+				build_cost_ic = -0.1
+				air_agility = 0.10
+				reliability = 0.05
+			}
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	## SAF ##
+
+	SAF_prioritizing_submarines_idea_trait = {
+		random = no
+
+		equipment_bonus = {
+			attack_submarine_hull = {
+				build_cost_ic = -0.05
+			}
+			cruise_submarine_hull = {
+				build_cost_ic = -0.05
+			}
+			ballistic_submarine_hull = {
+				build_cost_ic = -0.05
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	SAF_prioritizing_surface_idea_trait = {
+		random = no
+
+		equipment_bonus = {
+			corvette_hull = {
+				build_cost_ic = -0.05
+			}
+			destroyer_hull = {
+				build_cost_ic = -0.05
+			}
+			cruiser_hull = {
+				build_cost_ic = -0.05
+			}
+			carrier_hull = {
+				build_cost_ic = -0.05
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	## ENG ##
+
+	ENG_idea_expanded_submarine_production_trait = {
+		random = no
+
+		equipment_bonus = {
+			attack_submarine_hull = {
+				build_cost_ic = -0.1
+			}
+			cruise_submarine_hull = {
+				build_cost_ic = -0.1
+			}
+			ballistic_submarine_hull = {
+				build_cost_ic = -0.1
+			}
+		}
+	}
+	ENG_idea_tank_lineage_trait = {
+		random = no
+
+		equipment_bonus = {
+			mbt_tank_equipment = {
+				build_cost_ic = -0.05
+			}
+		}
+	}
+	ENG_idea_sas_tank_production_trait = {
+		random = no
+
+		equipment_bonus = {
+			mbt_tank_equipment = {
+				build_cost_ic = 0.15
+			}
+		}
+	}
+
+	## USA ##
+	
+	USA_cornered_president = {
+		random = no
+		stability_factor = -0.15
+		political_power_factor = 0.15
+	}
+	
+	USA_colin_powell_trait = {
+		random = no
+		sprite = 5
+		
+		army_attack_factor = 0.05
+		planning_speed = 0.03
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+
+	## VATICAN CITY ##
+
+	VAT_bishop_of_rome = {
+		random = no
+		stability_factor = 0.10
+	}
+}

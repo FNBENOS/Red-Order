@@ -1,0 +1,1206 @@
+add_namespace = Iraqvcitorysov
+add_namespace = top_sectret_player_only_sov
+add_namespace = African_Disaster_sov
+add_namespace = SA_VICTORY
+add_namespace = USSR
+add_namespace = sov_putin
+
+
+country_event = {
+	id = Iraqvcitorysov.1
+	title = Iraqvcitorysov.1.t
+	desc = Iraqvcitorysov.1.d
+
+	is_triggered_only = yes
+	option = {
+		name = "EURASIA FOREVER!"
+		add_political_power = 50
+		add_stability = 0.10
+		add_war_support = 0.25
+
+set_autonomy = {
+				target = MDE
+				autonomy_state = autonomy_integrated_puppet
+				freedom_level = 0.5
+			}
+			SOV = {
+				add_timed_idea = {
+					idea = RO_SOV_victory_in_iraq
+					days = 650
+				}
+			}
+			news_event = { id = News_from_RO.2 days = 1 }
+			hidden_effect = { SAF = { country_event = { id = civilwarSAF.1 days = 25 } } }
+	}
+
+
+}
+
+country_event = {
+	id = top_sectret_player_only_sov.1
+	title = top_sectret_player_only_sov.1.t
+	desc = top_sectret_player_only_sov.1.d
+
+	is_triggered_only = yes
+	option = {
+		name = "thanks bro!"
+
+
+	}
+
+
+}
+
+country_event = {
+	id = African_Disaster_sov.1
+	title = African_Disaster_sov.1.t
+	desc = African_Disaster_sov.1.d
+
+	is_triggered_only = yes
+	option = {
+		name = "NO... THIS CANT BE"
+		hidden_effect = {
+			news_event = { id = News_from_RO.4 days = 1 }
+			news_event = { id = News_from_RO.5 days = 2 }
+		}
+		custom_effect_tooltip = AFRICAN_DISASTER
+		hidden_effect = {
+		
+		ANG = {
+    create_faction = "South African Liberation Front"
+	add_to_faction = NMB
+    add_to_faction = BOT
+    add_to_faction = MZB
+    add_to_faction = RCG
+	add_to_faction = ZIM
+    add_to_faction = GAB
+    add_to_faction = ZAM
+}
+		
+		
+		
+		
+		
+			NMB = {
+				transfer_state = 893
+				transfer_state = 541
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				541 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = NMB
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+			BOT = {
+				transfer_state = 542
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				542 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = BOT
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+			MZB = {
+				transfer_state = 544
+				transfer_state = 896
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				544 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = MZB
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+			RCG = {
+				transfer_state = 772
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				772 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = RCG
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+			ZIM = {
+				transfer_state = 545
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				545 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = ZIM
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+			ANG = {
+				transfer_state = 892
+				transfer_state = 540
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				540 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = ANG
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+			GAB = {
+				transfer_state = 539
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				539 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = GAB
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+			ZAM = {
+				transfer_state = 771
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				771 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = ZAM
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = COG
+					type = annex_everything
+				}
+			}
+				
+			
+			
+			
+			ETT = {
+				transfer_state = 271
+				transfer_state = 838
+				transfer_state = 839
+				transfer_state = 840
+				transfer_state = 843
+				transfer_state = 841
+				transfer_state = 842
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				271 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = ETT
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = ETH
+					type = annex_everything
+				}
+			}
+			SOM = {
+				transfer_state = 559
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				559 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = SOM
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = ETH
+					type = annex_everything
+				}
+			}
+			TZN = {
+				transfer_state = 1114
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				1114 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = TZN
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = ETH
+					type = annex_everything
+				}
+			}
+			UGA = {
+				transfer_state = 548
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				548 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = UGA
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = ETH
+					type = annex_everything
+				}
+			}
+			KEN = {
+				transfer_state = 904
+				transfer_state = 547
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				904 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = KEN
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = ETH
+					type = annex_everything
+				}
+			}
+			MAD = {
+				transfer_state = 543
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				543 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = MAD
+						count = 5
+					}
+				}
+
+				declare_war_on = {
+					target = ETH
+					type = annex_everything
+				}
+			}		
+			
+			EGY = {
+				transfer_state = 907
+				transfer_state = 453
+				transfer_state = 457
+				transfer_state = 447
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				907 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = EGY
+						count = 14
+					}
+				}
+
+				declare_war_on = {
+					target = ALG
+					type = annex_everything
+				}
+			}
+			LBA = {
+				transfer_state = 448
+				transfer_state = 449
+				transfer_state = 450
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				448 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = LBA
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = ALG
+					type = annex_everything
+				}
+			}
+			ALL = {
+				transfer_state = 459
+				transfer_state = 460
+				transfer_state = 513
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				459 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = ALL
+						count = 7
+					}
+				}
+				513 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = ALL
+						count = 7
+					}
+				}
+
+				declare_war_on = {
+					target = ALG
+					type = annex_everything
+				}
+			}
+			MOR = {
+				transfer_state = 461
+				transfer_state = 290
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				461 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = MOR
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = ALG
+					type = annex_everything
+				}
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				CHA = {
+				transfer_state = 774
+				transfer_state = 775
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				774 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = CHA
+						count = 9
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			CAR = {
+				transfer_state = 660
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				660 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = CAR
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			SUD = {
+				transfer_state = 883
+				transfer_state = 551
+				transfer_state = 886
+				transfer_state = 767
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				883 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = SUD
+						count = 7
+					}
+				}
+				886 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = SUD
+						count = 7
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			NGR = {
+				transfer_state = 515
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				515 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = NGR
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			LIB = {
+				transfer_state = 298
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				298 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = LIB
+						count = 8
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			SIE = {
+				transfer_state = 700
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				700 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = SIE
+						count = 8
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			SOK = {
+				transfer_state = 901
+				transfer_state = 902
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				901 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = SOK
+						count = 7
+					}
+				}
+				902 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = SOK
+						count = 7
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			SEN = {
+				transfer_state = 272
+				transfer_state = 701
+				transfer_state = 296
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				272 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = SEN
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			MRT = {
+				transfer_state = 557
+				transfer_state = 786
+
+				division_template = {
+					name = "Afican Revolts"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 0 y = 4 }
+					}
+				}
+				557 = {
+					create_unit = {
+						division = "name = \"Afican Revolts\" division_template = \"Afican Revolts\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+						owner = MRT
+						count = 10
+					}
+				}
+
+				declare_war_on = {
+					target = GHA
+					type = annex_everything
+				}
+			}
+			}
+		}
+	}
+}
+country_event = {
+	id = SA_VICTORY.1
+	title = SA_VICTORY.1.t
+	desc = SA_VICTORY.1.d
+
+	is_triggered_only = yes
+	option = {
+		name = "EURASIA FOREVER!"
+		hidden_effect = {
+		news_event = { id = News_from_RO.6 days = 1 }
+		}
+		set_country_flag = sov_VIC_in_saf_cw
+
+	}
+
+
+}
+country_event = {
+	id = USSR.1
+	title = USSR.1.t
+	desc = USSR.1.d
+	picture = GFX_SOV_morning_in_kapital_event
+
+	is_triggered_only = yes
+	option = {
+		name = "..."
+
+	}
+
+
+}
+
+country_event = {
+	id = USSR.2
+	title = USSR.2.t
+	desc = USSR.2.d
+	picture = GFX_SOV_meeting
+
+	is_triggered_only = yes
+	option = {
+		name = "Well, you are right..."
+		add_political_power = -50
+		add_stability = -0.05
+
+	}
+
+
+}
+country_event = {
+	id = USSR.3
+	title = USSR.3.t
+	desc = USSR.3.d
+	picture = GFX_SOV_meeting
+
+	is_triggered_only = yes
+	option = {
+		name = "..."
+		add_political_power = 50
+
+	}
+
+
+}
+country_event = {
+	id = USSR.4
+	title = USSR.4.t
+	desc = USSR.4.d
+	picture = GFX_SOV_meeting
+
+	is_triggered_only = yes
+	option = {
+		name = "Rest in peace comrade..."
+		add_political_power = -50
+		add_stability = -0.05
+		kill_country_leader = yes
+		promote_character = SOV_Eurasian_Communist_Party
+		hidden_effect = { load_focus_tree = eurasia_1_leader_dead_focus }
+
+	}
+
+
+}
+country_event = {
+	id = USSR.5
+	title = USSR.5.t
+	desc = USSR.5.d
+	picture = GFX_SOV_rest_in_peace
+
+	is_triggered_only = yes
+	option = {
+		name = "Rest in peace comrade..."
+		add_political_power = 50
+		add_stability = 0.05
+
+	}
+
+
+}
+country_event = {
+	id = USSR.6
+	title = USSR.6.t
+	desc = USSR.6.d
+	picture = GFX_SOV_power_struggle
+
+	is_triggered_only = yes
+	option = {
+		name = "Party will support Nikolai Ryzhkov!"
+		ai_chance = { base = 33 }
+		add_stability = 0.08
+		set_country_flag = sov_conserwativ_win
+
+	}
+	option = {
+		name = "Eurasia needs someone like Yazov!"
+		ai_chance = { base = 33 }
+		add_stability = -0.02
+		set_country_flag = sov_yazov_win
+
+	}
+	option = {
+		name = "Eurasia Can be still saved by Putin!"
+		ai_chance = { base = 33 }
+		add_stability = 0.05
+		set_country_flag = sov_vlad_putin_win
+
+	}
+
+
+}
+country_event = {
+	id = USSR.7
+	title = USSR.7.t
+	desc = USSR.7.d
+	picture = GFX_SOV_power_struggle
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Ryzhkov is the future of Eurasia!"
+		ai_chance = { base = 33 }
+
+		clr_country_flag = sov_conserwativ_win
+		clr_country_flag = sov_yazov_win
+		clr_country_flag = sov_vlad_putin_win
+		set_country_flag = sov_conserwativ_win
+		add_stability = 0.05
+	}
+
+	option = {
+		name = "Yazov must lead the Union!"
+		ai_chance = { base = 33 }
+
+		clr_country_flag = sov_conserwativ_win
+		clr_country_flag = sov_yazov_win
+		clr_country_flag = sov_vlad_putin_win
+		set_country_flag = sov_yazov_win
+		add_stability = 0.05
+	}
+
+	option = {
+		name = "Putin is our only hope!"
+		ai_chance = { base = 33 }
+
+		clr_country_flag = sov_conserwativ_win
+		clr_country_flag = sov_yazov_win
+		clr_country_flag = sov_vlad_putin_win
+		set_country_flag = sov_vlad_putin_win
+		add_stability = 0.05
+	}
+}
+country_event = {
+	id = USSR.8
+	title = USSR.8.t
+	desc = USSR.8.d
+	picture = GFX_SOV_power_struggle
+
+	is_triggered_only = yes
+
+	option = {
+		name = "Nikolai Ryzhkov!"
+		trigger = {
+			has_country_flag = sov_conserwativ_win
+		}
+		SOV = {
+                add_popularity = {
+                    ideology = reformed_communism
+                    popularity = 0.15
+                }
+				set_politics = {
+                    ruling_party = reformed_communism
+                }
+				}
+		promote_character = SOV_nikolai_ryzhkov
+		news_event = { id = News_from_RO.10 days = 1 }
+	}
+
+	option = {
+		name = "Dmitry Yazov!"
+		trigger = {
+			has_country_flag = sov_yazov_win
+		}
+		SOV = {
+                add_popularity = {
+                    ideology = totalitarian_socialist
+                    popularity = 0.20
+                }
+				set_politics = {
+                    ruling_party = totalitarian_socialist
+                }
+				}
+		promote_character = SOV_dmitry_yazov
+		news_event = { id = News_from_RO.9 days = 1 }
+	}
+
+	option = {
+		name = "Vladimir Putin!"
+		trigger = {
+			has_country_flag = sov_vlad_putin_win
+		}
+		SOV = {
+                add_popularity = {
+                    ideology = eurasian_system
+                    popularity = 0.10
+                }
+				}
+		promote_character = SOV_vladimir_putin
+		news_event = { id = News_from_RO.8 days = 1 }
+		hidden_effect = { load_focus_tree = eurasia_putin_path_focus }
+	}
+}
+country_event = {
+	id = USSR.9
+	title = USSR.9.t
+	desc = USSR.9.d
+	picture = GFX_SOV_rest_in_peace
+
+	is_triggered_only = yes
+	option = {
+		name = "YOU DARE TO CHEAT IN MY MOD?! DIE IN PAIN"
+		add_ideas = RO_SOV_CHEATER
+
+
+	}
+
+
+}
+country_event = {
+	id = USSR.10
+	title = USSR.10.t
+	desc = USSR.10.d
+	picture = GFX_SOV_rest_in_peace
+
+	is_triggered_only = yes
+	option = {
+		name = "YOU DARE TO CHEAT IN MY MOD?! DIE IN PAIN"
+		add_ideas = RO_SOV_CHEATER
+
+
+	}
+
+
+}
+country_event = {
+	id = USSR.11
+	title = USSR.11.t
+	desc = USSR.11.d
+	picture = GFX_SOV_rest_in_peace
+
+	is_triggered_only = yes
+	option = {
+		name = "YOU DARE TO CHEAT IN MY MOD?! DIE IN PAIN"
+		add_ideas = RO_SOV_CHEATER
+
+
+	}
+
+
+}
+country_event = {
+	id = USSR.12
+	title = USSR.12.t
+	desc = USSR.12.d
+	picture = GFX_SOV_rest_in_peace
+
+	is_triggered_only = yes
+	option = {
+		name = "YOU DARE TO CHEAT IN MY MOD?! DIE IN PAIN"
+		add_ideas = RO_SOV_CHEATER
+
+
+	}
+
+
+}
+country_event = {
+	id = sov_putin.3
+	title = sov_putin.3.t
+	desc = sov_putin.3.d
+	is_triggered_only = yes
+
+	option = {
+		name = "The End..."
+		set_country_flag = SOV_putin_retired
+		clr_country_flag = putin_leader
+
+		if = {
+			limit = {
+				has_character = SOV_dmitry_yazov
+				SOV_dmitry_yazov = {
+					is_character_alive = yes
+				}
+			}
+			promote_character = {
+				character = SOV_dmitry_yazov
+				ideology = Totalitarianist
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					has_character = SOV_Eurasian_Communist_Party
+				}
+				promote_character = {
+					character = SOV_Eurasian_Communist_Party
+					ideology = Totalitarianist
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = sov_putin.2
+	title = sov_putin.2.t
+	desc = sov_putin.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = "Putin's Legitymacy secured!"
+		remove_idea = SOV_shadow_of_the_general_staff
+		set_country_flag = SOV_putin_is_good
+		clr_country_flag = putin_leader
+
+		
+	}
+}

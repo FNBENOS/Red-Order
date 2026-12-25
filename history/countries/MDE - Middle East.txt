@@ -1,0 +1,43 @@
+﻿capital = 291
+
+oob = "MDE_2000"
+country_lock_all_division_template = yes
+
+
+
+# Politics
+
+set_politics = {
+    ruling_party = eurasian_system
+	last_election = "1999.7.1"
+	election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    eurasian_system = 20
+	reformed_communism = 9
+	socialism = 8
+	totalitarian_socialist = 3
+	social_liberal = 20
+    liberalism = 20
+	conservative = 2
+    nationalism = 18
+    monarchist = 0
+}
+add_political_power = 23
+set_stability = 0.04
+set_war_support = 0.11
+add_command_power = 23
+add_manpower = 40123
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 40
+}
+declare_war_on = {
+	target = IRQ
+	type = annex_everything
+}
+
+recruit_character = MDE_Hafez_al_Assad
+

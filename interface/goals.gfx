@@ -1,0 +1,81 @@
+spriteTypes = {
+
+SpriteType = {
+	name = "GFX_SOV_another_vicory"
+	texturefile = "GFX/interface/goals/SOV/SOV_another_vicory.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_work_around_the_clock"
+	texturefile = "GFX/interface/goals/SOV/SOV_work_around_the_clock.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_defund_military"
+	texturefile = "GFX/interface/goals/SOV/SOV_defund_military.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_economic_reforms"
+	texturefile = "GFX/interface/goals/SOV/SOV_economic_reforms.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_adress_the_party"
+	texturefile = "GFX/interface/goals/SOV/SOV_adress_the_party.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_calm_party"
+	texturefile = "GFX/interface/goals/SOV/SOV_calm_party.dds"			
+	}
+SpriteType = {
+	name = "GFX_SOV_begin_reforms"
+	texturefile = "GFX/interface/goals/SOV/SOV_begin_reforms.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_administrative_reforms"
+	texturefile = "GFX/interface/goals/SOV/SOV_administrative_reforms.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_the_union_must_survive"
+	texturefile = "GFX/interface/goals/SOV/SOV_the_union_must_survive.dds"			
+	}
+SpriteType = {
+	name = "GFX_SOV_The_power_struggle"
+	texturefile = "GFX/interface/goals/SOV/SOV_The_power_struggle.dds"			
+	}
+SpriteType = {
+	name = "GFX_SOV_rest_in_peace_comrade"
+	texturefile = "GFX/interface/goals/SOV/SOV_rest_in_peace_comrade.dds"			
+	}
+	SpriteType = {
+	name = "GFX_SOV_Party_meeting"
+	texturefile = "GFX/interface/goals/SOV/SOV_Party_meeting.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_in_new_millennium"
+	texturefile = "GFX/interface/goals/SOV/SOV_in_new_millennium.dds"			
+	}
+
+SpriteType = {
+	name = "GFX_SOV_victory_with_a_price"
+	texturefile = "GFX/interface/goals/SOV/SOV_Victory_with_a_price.dds"			
+	}
+SpriteType = {
+	name = "GFX_SOV_morning_in_kapital"
+	texturefile = "GFX/interface/goals/SOV/SOV_Morning_in_kapital.dds"			
+	}
+
+	#### Generic continuous goal icons
+	
+	SpriteType = {
+	name = "GFX_no_content"
+	texturefile = "GFX/interface/goals/focus_generic_no_content.dds"			
+	}
+	
+	}
+

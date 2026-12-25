@@ -1,0 +1,99 @@
+add_namespace = Iraqvcitoryusa
+add_namespace = top_sectret_player_only
+add_namespace = African_disaster_usa
+add_namespace = African_is_lost
+
+
+country_event = {
+	id = Iraqvcitoryusa.1
+	title = Iraqvcitoryusa.1.t
+	desc = Iraqvcitoryusa.1.d
+	picture = GFX_USA_vic_iraq
+
+	is_triggered_only = yes
+	option = {
+		name = "FREEDOM FOREVER!"
+		add_political_power = 50
+		add_stability = 0.10
+		add_war_support = 0.25
+
+			USA = {
+				add_timed_idea = {
+					idea = RO_USA_victory_in_iraq
+					days = 650
+				}
+			}
+			news_event = { id = News_from_RO.1 days = 1 }
+			hidden_effect = { SAF = { country_event = { id = civilwarSAF.1 days = 25 } } }
+	}
+
+
+}
+country_event = {
+	id = top_sectret_player_only.1
+	title = top_sectret_player_only.1.t
+	desc = top_sectret_player_only.1.d
+
+
+	is_triggered_only = yes
+	option = {
+		name = "thanks bro!"
+
+
+	}
+
+
+}
+
+country_event = {
+	id = African_disaster_usa.1
+	title = African_disaster_usa.1.t
+	desc = African_disaster_usa.1.d
+	picture = GFX_USA_african_disaster
+
+
+	is_triggered_only = yes
+	option = {
+		name = "LET THE FIRE BURN!"
+		add_political_power = 200
+		add_stability = 0.20
+		add_war_support = 0.30
+
+			USA = {
+				add_timed_idea = {
+					idea = RO_USA_victory_in_South_africa
+					days = 800
+				}
+			}
+SOV = { country_event = { id = African_Disaster_sov.1 days = 1 } }
+	}
+	
+}
+
+country_event = {
+	id = African_is_lost.1
+	title = African_is_lost.1.t
+	desc = African_is_lost.1.d
+	picture = GFX_USA_african_disaster
+
+	is_triggered_only = yes
+
+	option = {
+		name = "We have to act now Mr. President..."
+		add_political_power = -200
+		add_stability = -0.20
+		add_war_support = -0.60
+		add_manpower = -70000
+
+		UKB = { add_opinion = {  value = -25 } }
+		CAN = { add_opinion = {  value = -25 } }
+		IRE = { add_opinion = {  value = -25 } }
+		INS = { add_opinion = {  value = -25 } }
+		AST = { add_opinion = {  value = -25 } }
+		NZL = { add_opinion = {  value = -25 } }
+		IND = { add_opinion = {  value = -25 } }
+		MEX = { add_opinion = {  value = -25 } }
+		CSS = { add_opinion = {  value = -25 } }
+}
+
+}

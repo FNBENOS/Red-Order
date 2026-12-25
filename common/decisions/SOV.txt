@@ -1,0 +1,554 @@
+RO_great_iraqi_revolt_category  = {
+
+	RO_eurasia_mobilize_militias = {
+		icon = GFX_iraq_prepare_for_war_1
+
+		allowed = {
+			tag = SOV
+		}
+
+		available = {
+			has_stability > 0.25
+			country_exists = MDE
+			tag = SOV
+		}
+
+		visible = {
+			tag = SOV
+			MDE = {
+				has_war_with = IRQ
+			}
+		}
+
+		cost = 50
+		days_remove = 15
+		days_re_enable = 30
+
+		complete_effect = {
+			MDE = {
+				add_war_support = 0.05
+				add_manpower = 15000
+			}
+		}
+
+		ai_will_do = {
+			base = 10
+		}
+	}
+
+	RO_iraq_revolt_secure_supply_lines = {
+		icon = GFX_iraq_prepare_for_war_2
+
+		allowed = {
+			tag = SOV
+		}
+
+		available = {
+		tag = SOV
+			country_exists = MDE
+		}
+
+		visible = {
+			tag = SOV
+			MDE = {
+				has_war_with = IRQ
+			}
+		}
+
+		cost = 35
+		days_remove = 20
+
+		complete_effect = {
+			MDE = {
+				add_timed_idea = {
+					idea = RO_mde_supply_lines_idea
+					days = 120
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 8
+		}
+	}
+	
+RO_Iraq_soviet_victory = {
+		icon = GFX_iraq_prepare_for_war_2
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		activation = {
+			NOT = {
+				country_exists = IRQ
+			}
+		}
+
+		available = {
+			NOT = {
+				country_exists = IRQ
+			}
+		}
+
+		visible = {
+			tag = SOV
+			NOT = {
+				has_country_flag = RO_iraq_revolt_finished
+			}
+		}
+
+		days_mission_timeout = 5
+		is_good = yes
+		fire_only_once = yes
+		cost = 15
+
+		complete_effect = {
+			country_event = {
+				id = Iraqvcitorysov.1
+				days = 1
+			}
+		}
+
+
+		timeout_effect = {
+			country_event = {
+				id = Iraqvcitorysov.1
+				days = 1
+			}
+		}
+
+		ai_will_do = {
+			base = 200
+		}
+	}
+	RO_Iraq_send_volunters = {
+	icon = GFX_iraq_prepare_for_war_2
+
+	allowed = {
+		original_tag = SOV
+	}
+
+	available = {
+		country_exists = MDE
+	}
+
+	visible = {
+		tag = SOV
+		MDE = {
+			has_war_with = IRQ
+		}
+	}
+
+	cost = 35
+	days_remove = 100
+	days_re_enable = 90
+
+	modifier = {
+		send_volunteers_tension = -0.50
+		send_volunteer_size = 3
+	}
+
+	complete_effect = {
+		MDE = {
+			add_war_support = 0.05
+		}
+	}
+
+	ai_will_do = {
+		base = 200
+	}
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RO_SAF_civil_war_sov_category  = {
+
+	RO_SOV_SAF_mobilize_revolts = {
+		icon = GFX_iraq_prepare_for_war_2
+
+		allowed = {
+			tag = SOV
+		}
+
+		available = {
+			has_stability > 0.25
+			country_exists = CSF
+			tag = SOV
+		}
+
+		visible = {
+			tag = SOV
+			CSF = {
+				has_war_with = SAF
+			}
+		}
+
+		cost = 50
+		days_remove = 15
+		days_re_enable = 30
+
+		complete_effect = {
+			CSF = {
+				add_war_support = 0.05
+				add_manpower = 35000
+			}
+		}
+
+		ai_will_do = {
+			base = 200
+		}
+	}
+
+	RO_SOV_SAF_secure_supply_lines = {
+		icon = GFX_iraq_prepare_for_war_2
+
+		allowed = {
+			tag = SOV
+		}
+
+		available = {
+		tag = SOV
+			country_exists = CSF
+		}
+
+		visible = {
+			tag = SOV
+			CSF = {
+				has_war_with = SAF
+			}
+		}
+
+		cost = 35
+		days_remove = 20
+
+		complete_effect = {
+			CSF = {
+				add_timed_idea = {
+					idea = RO_USA_SAF_secure_supply_lines
+					days = 120
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 200
+		}
+	}
+	
+
+RO_SOV_SAF_send_volunters = {
+	icon = GFX_iraq_prepare_for_war_2
+
+	allowed = {
+		original_tag = SOV
+	}
+
+	available = {
+		country_exists = CSF
+	}
+
+	visible = {
+		tag = SOV
+		CSF = {
+			has_war_with = SAF
+		}
+	}
+
+	cost = 35
+	days_remove = 110
+	days_re_enable = 90
+
+	modifier = {
+		send_volunteers_tension = -0.50
+		send_volunteer_size = 3
+	}
+
+	complete_effect = {
+		CSF = {
+			add_war_support = 0.05
+		}
+	}
+
+	ai_will_do = {
+		base = 200
+	}
+}
+	RO_SOV_SAF_build_factories = {
+		icon = GFX_iraq_prepare_for_war_2
+
+		allowed = {
+			tag = SOV
+		}
+
+		available = {
+			CSF = {
+				controls_state = 1104
+			}
+		}
+
+		visible = {
+			CSF = {
+				has_war_with = SAF
+			}
+		}
+
+		cost = 50
+		days_remove = 100
+		days_re_enable = 30
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+
+		remove_effect = {
+			if = {
+				limit = {
+					1104 = {
+						is_controlled_by = CSF
+					}
+				}
+				1104 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 200
+		}
+	}
+	RO_SOV_SAF_send_weapons = {
+		icon = GFX_iraq_prepare_for_war_2
+
+		allowed = {
+			tag = SOV
+		}
+
+		available = {
+			country_exists = CSF
+			has_equipment = {
+				infantry_equipment > 2999
+			}
+		}
+
+		visible = {
+			tag = SOV
+			CSF = {
+				has_war_with = SAF
+			}
+		}
+
+		cost = 50
+		days_remove = 20
+		days_re_enable = 40
+
+		complete_effect = {
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 3000
+				target = CSF
+			}
+		}
+
+		ai_will_do = {
+			base = 200
+		}
+	}
+	
+RO_SOV_SAF_South_African_Integration = {
+		icon = GFX_iraq_prepare_for_war_2
+
+		allowed = {
+			tag = SOV
+		}
+
+		activation = {
+			tag = SOV
+			country_exists = CSF
+			country_exists = COG
+			has_country_flag = sov_VIC_in_saf_cw
+		}
+
+		available = {
+			always = no
+		}
+
+		visible = {
+			tag = SOV
+			country_exists = CSF
+			country_exists = COG
+			has_country_flag = sov_VIC_in_saf_cw
+		}
+
+		cancel_trigger = {
+			OR = {
+				NOT = { country_exists = CSF }
+				NOT = { country_exists = COG }
+			}
+		}
+
+		is_good = yes
+		days_mission_timeout = 60
+		fire_only_once = yes
+
+		timeout_effect = {
+			if = {
+				limit = {
+					country_exists = CSF
+					country_exists = COG
+				}
+				COG = {
+					annex_country = {
+						target = CSF
+						transfer_troops = yes
+					}
+				}
+
+			}
+			hidden_effect = {
+		news_event = { id = News_from_RO.7 days = 1 }
+		}
+		}
+
+		ai_will_do = {
+			base = 200
+		}
+	}
+}
+
+SOV_putin_power_category = {
+	SOV_dec_kremlin_propaganda = {
+		icon = GFX_iraq_prepare_for_war_2
+		cost = 60
+		days_remove = 30
+		days_re_enable = 15
+		remove_effect = {
+			add_to_variable = { putin_legitimacy = 10 }
+			clamp_variable = { var = putin_legitimacy min = 0 max = 100 }
+			add_to_variable = { militarist_power = -5 }
+			clamp_variable = { var = militarist_power min = 0 max = 100 }
+			custom_effect_tooltip = SOV_putplus10
+		}
+	}
+
+	SOV_dec_concede_to_elites = {
+		icon = GFX_iraq_prepare_for_war_2
+		cost = 60
+		days_re_enable = 60
+		complete_effect = {
+			add_political_power = 25
+			add_to_variable = { putin_legitimacy = 5 }
+			clamp_variable = { var = putin_legitimacy min = 0 max = 100 }
+			custom_effect_tooltip = SOV_putplus5
+		}
+	}
+	SOV_dec_appease_militarists = {
+		icon = GFX_iraq_prepare_for_war_2
+		cost = 15
+		days_re_enable = 60
+		visible = {
+			NOT = { has_country_flag = SOV_putin_retired }
+		}
+		complete_effect = {
+			add_war_support = 0.05
+			add_to_variable = { militarist_power = 5 }
+			clamp_variable = { var = militarist_power min = 0 max = 100 }
+			add_to_variable = { putin_legitimacy = -5 }
+			clamp_variable = { var = putin_legitimacy min = 0 max = 100 }
+			custom_effect_tooltip = SOV_putminus5
+			custom_effect_tooltip = SOV_milPLUS5
+		}
+	}
+	SOV_dec_curb_militarists = {
+		icon = GFX_iraq_prepare_for_war_2
+		cost = 50
+		days_re_enable = 60
+		visible = {
+			NOT = { has_country_flag = SOV_putin_retired }
+		}
+		complete_effect = {
+			add_stability = -0.02
+			add_to_variable = { militarist_power = -5 }
+			clamp_variable = { var = militarist_power min = 0 max = 100 }
+			add_to_variable = { putin_legitimacy = 5 }
+			clamp_variable = { var = putin_legitimacy min = 0 max = 100 }
+			custom_effect_tooltip = SOV_putplus5
+			custom_effect_tooltip = SOV_milminus5
+		}
+	}
+	SOV_mission_yazov_making_moves = {
+		icon = GFX_iraq_prepare_for_war_2
+		available = {
+			always = no
+		}
+		activation = {
+			original_tag = SOV
+			has_country_flag = putin_leader
+			NOT = { has_country_flag = SOV_putin_retired }
+			NOT = { has_country_flag = SOV_militarists_dissolved }
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_country_flag = putin_leader }
+				has_country_flag = SOV_putin_retired
+				has_country_flag = SOV_militarists_dissolved
+			}
+		}
+		is_good = no
+		days_mission_timeout = 40
+		timeout_effect = {
+			add_to_variable = { militarist_power = 15 }
+			clamp_variable = { var = militarist_power min = 0 max = 100 }
+			custom_effect_tooltip = SOV_militaristsmakinmovesY
+		}
+	}
+
+	SOV_mission_militarists_making_moves = {
+		icon = GFX_iraq_prepare_for_war_2
+		available = {
+			always = no
+		}
+		activation = {
+			original_tag = SOV
+			has_country_flag = putin_leader
+			NOT = { has_country_flag = SOV_putin_retired }
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_country_flag = putin_leader }
+				has_country_flag = SOV_putin_retired
+			}
+		}
+		is_good = no
+		days_mission_timeout = 55
+		timeout_effect = {
+			add_to_variable = { militarist_power = 10 }
+			clamp_variable = { var = militarist_power min = 0 max = 100 }
+			custom_effect_tooltip = SOV_militaristsmakinmovesM
+		}
+	}
+
+}

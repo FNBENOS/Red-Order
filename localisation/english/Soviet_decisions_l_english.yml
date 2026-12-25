@@ -1,0 +1,70 @@
+﻿l_english:
+ RO_great_iraqi_revolt_category:0 "The Great Iraqi Revolt"
+ RO_great_iraqi_revolt_category_desc:0 "[RO_great_iraq_revolt_banner]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIraqi revolt is a great opportunity for NATO to get rid of Soviets from assyrian region.Order in region has been shattered..."
+
+ RO_eurasia_mobilize_militias:0 "Mobilize Revolutionary Militias"
+ RO_eurasia_mobilize_militias_desc:0 "[RO_great_iraq_revolt_banner]\nCall up local workers, peasants, and sympathetic troops to reinforce the order."
+
+ RO_iraq_revolt_secure_supply_lines:0 "Secure Desert and River Supply Lines"
+ RO_iraq_revolt_secure_supply_lines_desc:0 "[RO_great_iraq_revolt_banner]\nProtect roads, rail links, and river crossings to keep Eurasians supplied."
+
+ RO_iraq_revolt_declare_partial_victory:0 "Decleare partial victory!"
+ RO_iraq_revolt_declare_partial_victory:0 "[RO_great_iraq_revolt_banner]\nEstablish control over key centers and cement the gains of the uprising."
+ 
+ RO_mde_supply_lines_idea:0 "Secured Supply Lines"
+ RO_mde_supply_lines_idea_desc:0 "Protected roads, river crossings, and local depots keep our forces supplied in challenging terrain."
+ 
+ RO_SOV_victory_in_iraq:0 "Eurasian Victory in Iraq"
+ RO_SOV_victory_in_iraq_desc:0 ""
+ 
+ RO_Iraq_soviet_victory:0 "Decleare Victory in Iraq"
+ RO_Iraq_soviet_victory_desc:0 ""
+ 
+ RO_sov_iraq_volunteers_cap_idea:0 "Volunteers in Middle East"
+ RO_sov_iraq_volunteers_cap_idea_desc:0 ""
+ 
+ RO_Iraq_send_volunters:0 "Send Volunteers into Middle East"
+ RO_Iraq_send_volunters_desc:0 ""
+ 
+ RO_SOV_SAF_mobilize_revolts:0 "Mobilize Revolts"
+ RO_SOV_SAF_mobilize_revolts_desc:0 ""
+ 
+ RO_SAF_civil_war_sov_category:0 "The South African Civil War"
+ RO_SAF_civil_war_sov_category_desc:0 "[GFX_PROXY_saf_cw_cat_banner]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWe have to win this civil war to completly take over Africa!"
+ 
+ RO_SOV_SAF_secure_supply_lines:0 "Secure African Supply"
+ RO_SOV_SAF_secure_supply_lines_desc:0 "Why TF afr you reading desc???"
+ 
+ RO_SOV_SAF_send_volunters:0 "Send More Volunteers to Africa!"
+ RO_SOV_SAF_send_volunters_desc:0 "Why TF afr you reading desc???"
+ 
+ RO_SOV_SAF_build_factories:0 "Build Arms Factories for South Africa"
+ RO_SOV_SAF_build_factories_desc:0 "Why TF afr you reading desc???"
+ 
+ RO_SOV_SAF_send_weapons:0 "Send Weapons"
+ RO_SOV_SAF_send_weapons_desc:0 "Why TF afr you reading desc???"
+ 
+ RO_SOV_SAF_South_African_Integration:0 "South African Integration"
+ RO_SOV_SAF_South_African_Integration_desc:0 ""
+ 
+ SOV_putin_power_category:0 "Kremlin Legitimacy Struggle"
+ SOV_putin_power_category_desc:0 "[GFX_SOV_putin_banner]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPutin Legitimacy: §Y[?putin_legitimacy]§!/100\nMilitarist Power: §R[?militarist_power]§!/100\n\nKeep legitimacy above 70 before the 31st Party Congress and keep militarist power below 50."
+
+ SOV_dec_kremlin_propaganda:0 "Launch Putinist Media Campaign"
+ SOV_dec_kremlin_propaganda_desc:0 "[GFX_SOV_putin_banner]\nState television reinforces Putin's authority among citizens and cadres."
+
+ SOV_dec_concede_to_elites:0 "Concede to Bureaucrats"
+ SOV_dec_concede_to_elites_desc:0 "[GFX_SOV_putin_banner]\nTrade short-term political power for quiet grumbling in the ranks."
+
+ SOV_dec_appease_militarists:0 "Appease the Militarists"
+ SOV_dec_appease_militarists_desc:0 "[GFX_SOV_putin_banner]\nBoost war support at the cost of empowering Yazov's circle."
+
+ SOV_dec_curb_militarists:0 "Pressure the General Staff"
+ SOV_dec_curb_militarists_desc:0 "[GFX_SOV_putin_banner]\nTighten oversight over commanders to push militarist influence down."
+ 
+ SOV_mission_yazov_making_moves:0 "Yazov is making moves!"
+ SOV_mission_yazov_making_moves_desc:0 "[GFX_SOV_putin_banner]\nLeader of the militarists is making moves"
+ 
+ SOV_mission_militarists_making_moves:0 "Militarists are making moves!"
+ SOV_mission_militarists_making_moves_desc:0 "[GFX_SOV_putin_banner]\nMilitarists are making their moves!"
+ 

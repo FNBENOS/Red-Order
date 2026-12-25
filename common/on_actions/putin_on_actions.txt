@@ -1,0 +1,33 @@
+on_actions = {
+	on_monthly_pulse = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = SOV
+					has_country_flag = putin_leader
+					NOT = { has_country_flag = SOV_militarists_dissolved }
+					NOT = { has_country_flag = SOV_yazov_coup_done }
+					check_variable = { militarist_power > 50 }
+				}
+				set_country_flag = SOV_yazov_coup_done
+				clr_country_flag = putin_leader
+
+				if = {
+					limit = {
+						has_character = SOV_dmitry_yazov
+						SOV_dmitry_yazov = {
+							is_character_alive = yes
+							NOT = { is_country_leader = yes }
+						}
+					}
+					promote_character = {
+						character = SOV_dmitry_yazov
+						ideology = Totalitarianist
+					}
+				}
+
+				country_event = { id = sov_putin.1 }
+			}
+		}
+	}
+}

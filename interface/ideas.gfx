@@ -1,0 +1,11 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_SOV_EU_PAIN"
+		texturefile = "gfx/interface/ideas/SOV/SOV_EU_PAIN.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_Militarist_problem"
+		texturefile = "gfx/interface/ideas/SOV/SOV_Militarist_problem.dds"
+	}
+}
