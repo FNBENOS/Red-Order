@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_radio_station_cover_KINO_art"
+		texturefile = "gfx/radio_cover/radio_station_cover_KINO_art.dds"
+		noOfFrames = 2
+	}
+	}

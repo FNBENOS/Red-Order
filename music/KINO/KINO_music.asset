@@ -1,0 +1,52 @@
+
+
+music = {
+	name = "Pachka_Sigaret"
+	file = "Pachka_Sigaret.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Zvezda_po_imeni_Solntse"
+	file = "Zvezda_po_imeni_Solntse.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Spokoynaya_Noch"
+	file = "Spokoynaya_Noch.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Gruppa_Krovi"
+	file = "Gruppa_Krovi.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Kukushka"
+	file = "Kukushka.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Khochu_Peremen"
+	file = "Khochu_Peremen.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Konchitsya_Leto"
+	file = "Konchitsya_Leto.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Posledniy_Geroy"
+	file = "Posledniy_Geroy.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Vosmiklassnitsa"
+	file = "Vosmiklassnitsa.ogg"
+	volume = 1.0
+}
+music = {
+	name = "Pesnya_bez_slov"
+	file = "Pesnya_bez_slov.ogg"
+	volume = 1.0
+}

@@ -1,0 +1,28 @@
+capital = 439
+set_politics = {
+    ruling_party = liberalism
+    elections_allowed = yes
+    last_election = "1998.06.1"
+    election_frequency = 60
+}
+set_popularities = {
+    socialism = 24
+    eurasian_system = 0
+    reformed_communism = 6
+    totalitarian_socialist = 0
+    social_liberal = 24
+    liberalism = 38
+    conservative = 8
+    monarchist = 0
+    nationalism = 0
+}
+
+add_political_power = 200
+set_stability = 0.40
+set_war_support = 0.79
+add_command_power = 22
+add_manpower = 1340125
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 900
+}
