@@ -1,0 +1,43 @@
+﻿capital = 16
+
+oob = "CEU_2000"
+country_lock_all_division_template = yes
+
+
+
+# Politics
+
+set_politics = {
+    ruling_party = eurasian_system
+	last_election = "1999.7.1"
+	election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    eurasian_system = 20
+	reformed_communism = 6
+	socialism = 8
+	totalitarian_socialist = 4
+	social_liberal = 19
+    liberalism = 27
+	conservative = 9
+    nationalism = 6
+    monarchist = 1
+}
+
+add_political_power = 30
+set_stability = 0.03
+set_war_support = 0.03
+add_command_power = 2
+add_manpower = 60123
+add_equipment_to_stockpile = {
+	type = convoy
+	amount = 10
+}
+
+recruit_character = WEU_Robert_Hue
+
+add_ideas = {
+		RO_SOV_EUROPEAN_PAIN
+	}	

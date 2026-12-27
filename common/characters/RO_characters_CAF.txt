@@ -1,0 +1,17 @@
+characters = {
+	CAF_Alfonso_Portillo = {
+		name = "Alfonso Portillo"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAF/Alfonso.dds"
+			}
+		}
+		country_leader = {
+			ideology = social_liberalist
+			traits = { }
+			desc = ""
+			expire = "2025.1.1.1"
+			id = -1
+		}
+	}
+}
