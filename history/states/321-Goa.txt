@@ -1,0 +1,29 @@
+
+state={
+	id=321
+	name="STATE_321"
+	manpower = 6328726
+
+	state_category = town
+
+	history={
+		owner = IND
+		add_core_of = IND
+		victory_points = {
+			1273 9 
+		}
+		buildings = {
+			infrastructure = 3 #was: 5
+			arms_factory = 2
+			1273 ={
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		1273 
+	}
+
+	local_supplies=0.0 
+}

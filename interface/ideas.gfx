@@ -1,0 +1,23 @@
+spriteTypes = {
+
+spriteType = {
+		name = "GFX_idea_SOV_devastated_army"
+		texturefile = "gfx/interface/ideas/SOV/SOV_devastated_army.dds"
+	}
+spriteType = {
+		name = "GFX_idea_SOV_vic_in_ww3"
+		texturefile = "gfx/interface/ideas/SOV/SOV_vic_in_ww3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_EU_PAIN"
+		texturefile = "gfx/interface/ideas/SOV/SOV_EU_PAIN.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_Militarist_problem"
+		texturefile = "gfx/interface/ideas/SOV/SOV_Militarist_problem.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_SOV_devastated_economy"
+		texturefile = "gfx/interface/ideas/SOV/SOV_devastated_economy.dds"
+	}
+}
