@@ -1,0 +1,33 @@
+state = {
+	id=931
+	name="STATE_931"
+	manpower = 1745101
+	state_category = city
+	resources = {
+		steel = 20 
+		aluminium = 25
+	}
+
+	history = {
+		owner = UKB
+		add_core_of = UKB
+		victory_points = {
+			11332 14 #Carlisle
+		}
+		victory_points = {
+			13586 6 #Carlisle
+		}
+		victory_points = {
+			13587 11 #Carlisle
+		}
+		buildings = {
+			infrastructure = 3 #was: 6
+			industrial_complex = 4
+		}
+	}
+
+	provinces = {
+		219 6399 9285 11332 13586 13587
+	}
+	local_supplies = 0.000
+}

@@ -1,0 +1,40 @@
+state = {
+	id = 1021
+	name = "STATE_1021"
+	manpower = 4035245
+	
+	state_category = metropolis
+	
+	resources = {
+		steel = 10
+		tungsten =29
+		aluminium = 5
+	}
+
+	history = {
+
+		owner = INS
+		add_core_of = SNG
+		add_core_of = INS
+
+		victory_points = {
+			12299 30 # Singapore
+		}
+
+		buildings = {
+
+			infrastructure = 2
+			industrial_complex = 12
+			air_base = 6
+
+
+		}
+		
+	}
+
+	provinces = {
+		12299
+	}
+
+	local_supplies = 0.0 
+}

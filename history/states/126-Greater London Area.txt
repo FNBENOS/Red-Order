@@ -1,0 +1,42 @@
+state={
+	id=126
+	name="STATE_126"
+	manpower=7237000
+	
+	state_category = megalopolis
+
+	history={
+		owner = UKB
+		victory_points = {
+			6103 50 
+		}
+		victory_points = {
+			13581 60 
+		}
+		victory_points = {
+			13582 9 
+		}
+		victory_points = {
+			11333 30 
+		}
+		victory_points = {
+			13583 11 
+		}
+		buildings = {
+			infrastructure = 5 #was: 9
+			arms_factory = 5
+			industrial_complex = 4
+			dockyard = 1
+			anti_air_building = 4
+			air_base = 8
+			
+
+		}
+		add_core_of = UKB
+	}
+	provinces={
+		6103 11333 13581 13582 13583
+	}
+
+	local_supplies=5.0 
+}

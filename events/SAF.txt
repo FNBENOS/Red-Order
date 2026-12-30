@@ -1,0 +1,29 @@
+add_namespace = civilwarSAF
+
+
+country_event = {
+	id = civilwarSAF.1
+	title = civilwarSAF.1.t
+	desc = civilwarSAF.1.d
+
+	is_triggered_only = yes
+	option = {
+		name = "okay"
+		news_event = { id = News_from_RO.3 days = 1 }
+		USA = { country_event = { id = top_sectret_player_only.1 days = 1 } }
+		SOV = { country_event = { id = top_sectret_player_only_sov.1 days = 1 } }
+CSF = {
+			transfer_state = 1104
+			transfer_state = 719
+			transfer_state = 1105
+			transfer_state = 275
+			
+			declare_war_on = {
+				target = SAF
+				type = annex_everything
+			}
+		}
+}
+
+
+}

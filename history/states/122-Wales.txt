@@ -1,0 +1,41 @@
+state= {
+	id=122
+	name="STATE_122"
+	manpower = 2910200
+	
+	state_category = city
+	
+	resources={
+		steel=11 # was: 16
+		aluminium=34 # was: 4
+		coal = 55 #initial distribution
+	}
+
+	history=
+	{
+		owner = UKB
+		victory_points = {
+			407 7 #Swansea
+		}
+		victory_points = {
+			311 3 #Wrexham
+		}
+		victory_points = { 377 20 }
+		victory_points = { 13590 6 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+			377 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = UKB
+		add_core_of = WLS
+	}
+
+	provinces={
+	253 311 377 407 3274 6363 9364 11361 13589 13590	
+	}
+
+	local_supplies=0.0 
+}
